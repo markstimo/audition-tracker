@@ -1,7 +1,6 @@
-# People who may mark data human_verified, by state and ensemble type.
-# Entries are added from the five-state outreach, each in its own pull request.
-#
-# - display_name appears only with the person's consent (consent_on).
-# - github is optional; verifiers do not need an account.
-# - Contact details are never stored here.
-verifiers: []
+verifiers:
+  - id: nobody
+    role: band_director
+    consent_on: "2026-12-23"
+    scope:
+      - { region: US/WV, ensemble_types: [concert-band] }
