@@ -5,3 +5,5 @@ dist/
 
 # Source documents are never committed; see the copyright rules in the plan.
 *.pdf
+# The E107 fixture is a dummy forbidden file, not a source document.
+!fixtures/invalid/**/*.pdf
