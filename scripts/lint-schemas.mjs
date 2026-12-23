@@ -4,6 +4,9 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
+  API_SCHEMA_DIR,
+  API_SCHEMA_NAMES,
+  apiSchemaId,
   createAjv,
   loadPublishedSchema,
   publishedSchemaId,
@@ -57,12 +60,24 @@ async function main() {
     }
   }
 
+  for (const name of API_SCHEMA_NAMES) {
+    const file = `schemas/api/v1/${name}.schema.json`;
+    const schema = JSON.parse(await readFile(join(API_SCHEMA_DIR, `${name}.schema.json`), "utf8"));
+    if ("$id" in schema) problems.push(`${file}: must not declare $id; it is derived from SCHEMA_BASE_URL`);
+    findFormatsWithoutPattern(schema, file, problems);
+    try {
+      createAjv().compile({ $id: apiSchemaId(name), ...schema });
+    } catch (error) {
+      problems.push(`${file}: ${error.message}`);
+    }
+  }
+
   if (problems.length) {
     for (const problem of problems) console.error(problem);
     console.error(`${problems.length} problem(s)`);
     process.exit(1);
   }
-  console.log(`${SOURCE_SCHEMA_NAMES.length + 1} schemas compiled in strict mode, 0 problems`);
+  console.log(`${SOURCE_SCHEMA_NAMES.length + 1 + API_SCHEMA_NAMES.length} schemas compiled in strict mode, 0 problems`);
 }
 
 main().catch((error) => {

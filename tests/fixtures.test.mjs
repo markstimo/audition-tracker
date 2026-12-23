@@ -18,8 +18,8 @@ before(async () => {
 });
 
 describe("valid fixtures", () => {
-  test("validate with no issues", () => {
-    assert.deepEqual(result.issues, []);
+  test("validate with no errors", () => {
+    assert.deepEqual(result.issues.filter((issue) => issue.level === "error"), []);
     assert.equal(result.packets.length, 9);
   });
 
@@ -73,7 +73,7 @@ describe("validator catches broken copies", () => {
     await cp(VALID, dir, { recursive: true });
     await mutate(dir);
     try {
-      return (await validateTarget(dir)).issues.map((issue) => issue.code);
+      return (await validateTarget(dir)).issues.filter((issue) => issue.level === "error").map((issue) => issue.code);
     } finally {
       await rm(dir, { recursive: true, force: true });
     }
@@ -103,7 +103,7 @@ describe("validator catches broken copies", () => {
 
   test("E103 for a candidate without _ensemble.yaml", async () => {
     const codes = await brokenCopy((dir) => rm(join(dir, "ZZ/EX/2026-2027/orchestra/_ensemble.yaml")));
-    assert.deepEqual(codes, ["E103", "E103"]);
+    assert.deepEqual(codes, ["E205", "E103", "E103"]);
   });
 
   test("E104 for an id that does not match the path", async () => {

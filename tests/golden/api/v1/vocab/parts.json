@@ -1,0 +1,26 @@
+{
+  "parts": [
+    {
+      "id": "violin-1",
+      "name": "Violin I",
+      "instruments": [
+        "violin"
+      ]
+    },
+    {
+      "id": "violin-2",
+      "name": "Violin II",
+      "instruments": [
+        "violin"
+      ]
+    },
+    {
+      "id": "lead",
+      "name": "Lead",
+      "instruments": [
+        "trumpet-bb",
+        "saxophone-alto"
+      ]
+    }
+  ]
+}

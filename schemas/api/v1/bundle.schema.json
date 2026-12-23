@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "API v1 cycle bundle",
+  "description": "Open consumer schema for /api/v1/bundles/<COUNTRY>/<REGION>/<CYCLE>.json. Each packet is a resolved audition packet. Unknown fields are allowed.",
+  "type": "object",
+  "required": ["api", "schema_version", "country", "region", "cycle", "packets"],
+  "properties": {
+    "api": { "const": "v1" },
+    "schema_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "country": { "type": "string", "pattern": "^[A-Z]{2}$" },
+    "region": { "type": "string", "pattern": "^[A-Z0-9]{1,3}$" },
+    "cycle": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{4}$" },
+    "packets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["schema_version", "id"],
+        "properties": {
+          "schema_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}/[A-Z0-9]{1,3}/[0-9]{4}-[0-9]{4}/[a-z0-9]+(-[a-z0-9]+)*/[a-z0-9]+(-[a-z0-9]+)*$"
+          }
+        }
+      }
+    }
+  }
+}

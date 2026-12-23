@@ -1,0 +1,1996 @@
+{
+  "api": "v1",
+  "schema_version": "0.1.0",
+  "country": "ZZ",
+  "region": "EX",
+  "cycle": "2026-2027",
+  "packets": [
+    {
+      "schema_version": "0.1.0",
+      "id": "ZZ/EX/2026-2027/choir/soprano-1",
+      "fixture": true,
+      "country": "ZZ",
+      "region": "EX",
+      "cycle": "2026-2027",
+      "ensemble_id": "choir",
+      "ensemble_type": "choir",
+      "level": "high_school",
+      "status": "published",
+      "requirements_status": "complete",
+      "revision": 1,
+      "changelog": [
+        {
+          "revision": 1,
+          "date": "2026-09-10",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "ensemble_revision": 1,
+      "ensemble_changelog": [
+        {
+          "revision": 1,
+          "date": "2026-09-07",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "authority": {
+        "id": "example-cda",
+        "name": "Example Choral Directors Association",
+        "url": "https://example.org/cda"
+      },
+      "ensemble": {
+        "name": "Example All-State Choir"
+      },
+      "feeds": [],
+      "candidate": {
+        "label": "Soprano I",
+        "voice_parts": [
+          "soprano-1"
+        ]
+      },
+      "pathway": {
+        "entry": "qualifying_stage",
+        "stages": [
+          {
+            "id": "district",
+            "level": "district",
+            "name": "Example District Chorus",
+            "role": "prerequisite"
+          },
+          {
+            "id": "state-audition",
+            "level": "state",
+            "name": "Example All-State Choir Audition",
+            "role": "audition"
+          }
+        ]
+      },
+      "eligibility": {
+        "grades": [
+          10,
+          11,
+          12
+        ]
+      },
+      "rotation": {
+        "scheme": "example-choir-4yr",
+        "position": "1",
+        "label": "Year 1",
+        "length": 4
+      },
+      "requirements": [
+        {
+          "id": "quartet-excerpt",
+          "type": "vocal_excerpt",
+          "title": "Audition piece",
+          "work": {
+            "title": "EXAMPLE Choral Piece",
+            "composer": "Example, K."
+          },
+          "part_keys": [
+            {
+              "voice_parts": [
+                "soprano-1",
+                "tenor-1"
+              ],
+              "key": "Bb major"
+            }
+          ],
+          "language": "English",
+          "cuts_status": "judge_selected",
+          "performed_with": "quartet",
+          "weight_percent": 70,
+          "display": "EXAMPLE Choral Piece by Example, K. (in English): passages chosen by the judge. Keys: Soprano I/Tenor I in Bb major. Sung in a quartet. Worth 70% of the score."
+        },
+        {
+          "id": "range",
+          "type": "vocal_range",
+          "title": "Range check",
+          "low": "A3",
+          "high": "A5",
+          "demonstrated_by": "student_choice_vocalise",
+          "purpose": "placement",
+          "display": "Demonstrate your range from A3 to A5 using a warm-up of your choice. Used to place you in a voice part."
+        },
+        {
+          "id": "sight-reading",
+          "type": "sight_reading",
+          "title": "Sight-singing",
+          "length_measures": 8,
+          "keys": [
+            "Eb major"
+          ],
+          "meters": [
+            "4/4",
+            "3/4"
+          ],
+          "study_seconds": 30,
+          "criteria": "One octave range; steps and skips within the tonic triad; quarter, half and eighth notes.",
+          "weight_percent": 30,
+          "display": "Sight-reading: 8 measures, 30 seconds to study it first, in Eb major, in 4/4 or 3/4 time. One octave range; steps and skips within the tonic triad; quarter, half and eighth notes. Worth 30% of the score."
+        }
+      ],
+      "selection_groups": [],
+      "submission": {
+        "formats": [
+          "varies_by_district"
+        ],
+        "deadline": null,
+        "deadline_status": "varies_by_district",
+        "key_dates": [
+          {
+            "kind": "event",
+            "date": "2027-04-22",
+            "label": "All-State Choir concert"
+          }
+        ],
+        "accompaniment": {
+          "policy": "prohibited",
+          "notes": "Auditions are unaccompanied."
+        },
+        "timezone": "America/New_York"
+      },
+      "provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-09-10T12:00:00Z",
+        "sources": [
+          {
+            "kind": "email",
+            "received_from_org": "Example Choral Directors Association",
+            "received_at": "2026-09-07"
+          }
+        ],
+        "source_urls": []
+      },
+      "ensemble_provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-09-07T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/cda/all-state",
+            "kind": "web_page"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/cda/all-state"
+        ]
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "schema_version": "0.1.0",
+      "id": "ZZ/EX/2026-2027/concert-band/clarinet",
+      "fixture": true,
+      "country": "ZZ",
+      "region": "EX",
+      "cycle": "2026-2027",
+      "ensemble_id": "concert-band",
+      "ensemble_type": "concert-band",
+      "level": "high_school",
+      "status": "published",
+      "requirements_status": "complete",
+      "revision": 2,
+      "changelog": [
+        {
+          "revision": 2,
+          "date": "2026-09-15",
+          "kind": "authority_errata",
+          "summary": "Etude 1 cut shortened to measure 32.",
+          "requirement_ids": [
+            "etude-1"
+          ]
+        },
+        {
+          "revision": 1,
+          "date": "2026-08-01",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "ensemble_revision": 2,
+      "ensemble_changelog": [
+        {
+          "revision": 2,
+          "date": "2026-09-01",
+          "kind": "date_change",
+          "summary": "Late postmark deadline extended by one week."
+        },
+        {
+          "revision": 1,
+          "date": "2026-08-01",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "authority": {
+        "id": "example-mea",
+        "name": "Example Music Educators Association",
+        "url": "https://example.org/mea"
+      },
+      "ensemble": {
+        "name": "Example All-State Band"
+      },
+      "feeds": [],
+      "candidate": {
+        "label": "B-flat Clarinet",
+        "instruments": [
+          "clarinet-bb"
+        ]
+      },
+      "pathway": {
+        "entry": "qualifying_stage",
+        "stages": [
+          {
+            "id": "district",
+            "level": "district",
+            "name": "Example District Band Festival",
+            "role": "prerequisite"
+          },
+          {
+            "id": "state-audition",
+            "level": "state",
+            "name": "Example All-State Audition",
+            "role": "audition"
+          }
+        ]
+      },
+      "eligibility": {
+        "grades": [
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "requirements": [
+        {
+          "id": "major-scales",
+          "type": "scales",
+          "title": "Major scales",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "major",
+              "tonics": [
+                "C",
+                "Bb",
+                "Eb",
+                "D",
+                "A"
+              ],
+              "octaves": 2
+            },
+            {
+              "scale": "major",
+              "tonics": [
+                "F",
+                "G"
+              ],
+              "octaves": 3
+            }
+          ],
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 120,
+            "strictness": "minimum"
+          },
+          "rhythm_pattern": "quarter on the tonic, eighths between",
+          "memorized": true,
+          "perform": {
+            "mode": "choose_n",
+            "unit": "tonic",
+            "count": 2,
+            "chosen_by": "judge",
+            "revealed": "in_room"
+          },
+          "weight_percent": 20,
+          "display": "Major scales on C, Bb, Eb, D and A, 2 octaves; and major scales on F and G, 3 octaves. Written pitch. Tempo at least quarter = 120. Rhythm: quarter on the tonic, eighths between. From memory. The judge picks 2 scales in the audition room. Worth 20% of the score."
+        },
+        {
+          "id": "chromatic-scale",
+          "type": "scales",
+          "title": "Chromatic scale",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "chromatic",
+              "range": {
+                "low": "E3",
+                "high": "G6"
+              },
+              "rhythm_pattern": "sixteenths"
+            }
+          ],
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 80,
+            "strictness": "minimum"
+          },
+          "memorized": true,
+          "perform": {
+            "mode": "all"
+          },
+          "weight_percent": 10,
+          "display": "Chromatic scale, from E3 to G6 (sixteenths). Written pitch. Tempo at least quarter = 80. From memory. Worth 10% of the score."
+        },
+        {
+          "id": "etude-1",
+          "type": "etude",
+          "title": "Technical etude",
+          "work": {
+            "title": "EXAMPLE Etude Book for Clarinet",
+            "composer": "Example, A.",
+            "publisher": "Example Press"
+          },
+          "locator": {
+            "number": "12",
+            "pages": "14"
+          },
+          "cuts_status": "published",
+          "cuts": [
+            {
+              "from": {
+                "measure": 1
+              },
+              "to": {
+                "measure": 32,
+                "beat": 1
+              }
+            }
+          ],
+          "tempo": {
+            "beat_unit": "dotted_quarter",
+            "bpm_min": 60,
+            "bpm_max": 72,
+            "strictness": "range"
+          },
+          "weight_percent": 40,
+          "display": "EXAMPLE Etude Book for Clarinet by Example, A., No. 12, p. 14: from m. 1 to m. 32 beat 1. Tempo dotted quarter = 60 to 72. Worth 40% of the score."
+        },
+        {
+          "id": "sight-reading",
+          "type": "sight_reading",
+          "title": "Sight-reading",
+          "study_seconds": 30,
+          "weight_percent": 30,
+          "display": "Sight-reading: 30 seconds to study it first. Worth 30% of the score."
+        }
+      ],
+      "selection_groups": [],
+      "submission": {
+        "formats": [
+          "live_in_person"
+        ],
+        "deadline": "2026-10-10",
+        "deadline_kind": "postmark",
+        "deadline_status": "announced",
+        "late_deadline": "2026-10-17",
+        "key_dates": [
+          {
+            "kind": "materials_released",
+            "date": "2026-08-15"
+          },
+          {
+            "kind": "audition_day",
+            "date": "2026-12-05",
+            "location": "Example High School"
+          },
+          {
+            "kind": "event",
+            "date": "2027-03-04",
+            "label": "All-State concert"
+          }
+        ],
+        "submitted_by": "director",
+        "fee": {
+          "amount": 20,
+          "currency": "USD",
+          "per": "instrument",
+          "late_amount": 30
+        },
+        "accompaniment": {
+          "policy": "not_applicable"
+        },
+        "timezone": "America/New_York"
+      },
+      "provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-09-15T14:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/allstate/clarinet.pdf",
+            "kind": "pdf",
+            "document_version": "Rev. Sept 15"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/allstate/clarinet.pdf"
+        ]
+      },
+      "ensemble_provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-09-01T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/mea/band/audition-information",
+            "kind": "web_page"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/mea/band/audition-information"
+        ]
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "schema_version": "0.1.0",
+      "id": "ZZ/EX/2026-2027/concert-band/oboe",
+      "fixture": true,
+      "country": "ZZ",
+      "region": "EX",
+      "cycle": "2026-2027",
+      "ensemble_id": "concert-band",
+      "ensemble_type": "concert-band",
+      "level": "high_school",
+      "status": "published",
+      "requirements_status": "complete",
+      "revision": 1,
+      "changelog": [
+        {
+          "revision": 1,
+          "date": "2026-08-15",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "ensemble_revision": 2,
+      "ensemble_changelog": [
+        {
+          "revision": 2,
+          "date": "2026-09-01",
+          "kind": "date_change",
+          "summary": "Late postmark deadline extended by one week."
+        },
+        {
+          "revision": 1,
+          "date": "2026-08-01",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "authority": {
+        "id": "example-mea",
+        "name": "Example Music Educators Association",
+        "url": "https://example.org/mea"
+      },
+      "ensemble": {
+        "name": "Example All-State Band"
+      },
+      "feeds": [
+        "orchestra"
+      ],
+      "candidate": {
+        "label": "Oboe",
+        "instruments": [
+          "oboe"
+        ]
+      },
+      "pathway": {
+        "entry": "qualifying_stage",
+        "stages": [
+          {
+            "id": "district",
+            "level": "district",
+            "name": "Example District Band Festival",
+            "role": "prerequisite"
+          },
+          {
+            "id": "state-audition",
+            "level": "state",
+            "name": "Example All-State Audition",
+            "role": "audition"
+          }
+        ]
+      },
+      "eligibility": {
+        "grades": [
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "requirements": [
+        {
+          "id": "major-scales",
+          "type": "scales",
+          "title": "Major scales",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "major",
+              "tonics": [
+                "C",
+                "F",
+                "Bb",
+                "Eb",
+                "Ab",
+                "G",
+                "D",
+                "A",
+                "E"
+              ],
+              "octaves": 2
+            }
+          ],
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 100,
+            "strictness": "minimum"
+          },
+          "articulation": "slur up, tongue down",
+          "memorized": true,
+          "perform": {
+            "mode": "choose_n",
+            "unit": "tonic",
+            "count": 3,
+            "chosen_by": "judge",
+            "revealed": "in_room"
+          },
+          "weight_percent": 15,
+          "display": "Major scales on C, F, Bb, Eb, Ab, G, D, A and E, 2 octaves. Written pitch. Tempo at least quarter = 100. Slur up, tongue down. From memory. The judge picks 3 scales in the audition room. Worth 15% of the score."
+        },
+        {
+          "id": "chromatic-scale",
+          "type": "scales",
+          "title": "Chromatic scale",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "chromatic",
+              "range": {
+                "low": "Bb3",
+                "high": "F6"
+              }
+            }
+          ],
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 100,
+            "strictness": "minimum"
+          },
+          "weight_percent": 10,
+          "display": "Chromatic scale, from Bb3 to F6. Written pitch. Tempo at least quarter = 100. Worth 10% of the score."
+        },
+        {
+          "id": "etude-1",
+          "type": "etude",
+          "title": "Lyrical etude",
+          "work": {
+            "title": "EXAMPLE Melodic Studies for Oboe",
+            "composer": "Example, B."
+          },
+          "locator": {
+            "number": "8",
+            "pages": "11-12"
+          },
+          "cuts_status": "published",
+          "cuts": [
+            {
+              "from": {
+                "measure": 1
+              },
+              "to": {
+                "measure": 24
+              }
+            },
+            {
+              "label": "second section",
+              "from": {
+                "measure": 41,
+                "pickup": true
+              },
+              "to": {
+                "descriptor": "the first fermata"
+              }
+            }
+          ],
+          "tempo": {
+            "marking": "Andante",
+            "beat_unit": "eighth",
+            "bpm": 72,
+            "strictness": "suggested"
+          },
+          "weight_percent": 35,
+          "display": "EXAMPLE Melodic Studies for Oboe by Example, B., No. 8, pp. 11-12: from m. 1 to m. 24; second section, from the pickup to m. 41 to the first fermata. Tempo Andante, eighth = 72 (suggested). Worth 35% of the score."
+        },
+        {
+          "id": "solo",
+          "type": "solo",
+          "title": "Solo",
+          "mode": "from_list",
+          "list": {
+            "name": "Example Graded Solo List, Class A or B",
+            "url": "https://example.org/mea/solo-list"
+          },
+          "accompaniment": {
+            "policy": "permitted"
+          },
+          "weight_percent": 20,
+          "display": "A solo from Example Graded Solo List, Class A or B. Accompaniment allowed. Worth 20% of the score."
+        },
+        {
+          "id": "sight-reading",
+          "type": "sight_reading",
+          "title": "Sight-reading",
+          "study_seconds": 30,
+          "weight_percent": 20,
+          "display": "Sight-reading: 30 seconds to study it first. Worth 20% of the score."
+        }
+      ],
+      "selection_groups": [],
+      "submission": {
+        "formats": [
+          "live_in_person"
+        ],
+        "deadline": "2026-10-10",
+        "deadline_kind": "postmark",
+        "deadline_status": "announced",
+        "late_deadline": "2026-10-17",
+        "key_dates": [
+          {
+            "kind": "materials_released",
+            "date": "2026-08-15"
+          },
+          {
+            "kind": "audition_day",
+            "date": "2026-12-05",
+            "location": "Example High School"
+          },
+          {
+            "kind": "event",
+            "date": "2027-03-04",
+            "label": "All-State concert"
+          }
+        ],
+        "submitted_by": "director",
+        "fee": {
+          "amount": 20,
+          "currency": "USD",
+          "per": "instrument",
+          "late_amount": 30
+        },
+        "accompaniment": {
+          "policy": "not_applicable"
+        },
+        "timezone": "America/New_York"
+      },
+      "provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-08-15T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/allstate/oboe.pdf",
+            "kind": "pdf"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/allstate/oboe.pdf"
+        ]
+      },
+      "ensemble_provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-09-01T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/mea/band/audition-information",
+            "kind": "web_page"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/mea/band/audition-information"
+        ]
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "schema_version": "0.1.0",
+      "id": "ZZ/EX/2026-2027/concert-band/percussion",
+      "fixture": true,
+      "country": "ZZ",
+      "region": "EX",
+      "cycle": "2026-2027",
+      "ensemble_id": "concert-band",
+      "ensemble_type": "concert-band",
+      "level": "high_school",
+      "status": "published",
+      "requirements_status": "complete",
+      "revision": 1,
+      "changelog": [
+        {
+          "revision": 1,
+          "date": "2026-08-15",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "ensemble_revision": 2,
+      "ensemble_changelog": [
+        {
+          "revision": 2,
+          "date": "2026-09-01",
+          "kind": "date_change",
+          "summary": "Late postmark deadline extended by one week."
+        },
+        {
+          "revision": 1,
+          "date": "2026-08-01",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "authority": {
+        "id": "example-mea",
+        "name": "Example Music Educators Association",
+        "url": "https://example.org/mea"
+      },
+      "ensemble": {
+        "name": "Example All-State Band"
+      },
+      "feeds": [],
+      "candidate": {
+        "label": "Percussion",
+        "instruments": [
+          "snare-drum",
+          "marimba",
+          "timpani"
+        ]
+      },
+      "pathway": {
+        "entry": "qualifying_stage",
+        "stages": [
+          {
+            "id": "district",
+            "level": "district",
+            "name": "Example District Band Festival",
+            "role": "prerequisite"
+          },
+          {
+            "id": "state-audition",
+            "level": "state",
+            "name": "Example All-State Audition",
+            "role": "audition"
+          }
+        ]
+      },
+      "eligibility": {
+        "grades": [
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "equipment": {
+        "provided": [
+          "Four timpani",
+          "4.3-octave marimba",
+          "Concert snare drum"
+        ],
+        "bring": [
+          "Sticks and mallets"
+        ]
+      },
+      "requirements": [
+        {
+          "id": "rudiments",
+          "type": "rudiments",
+          "title": "Rudiments",
+          "applies_to": [
+            "snare-drum"
+          ],
+          "items": [
+            {
+              "name": "Single Stroke Roll",
+              "pas_number": 1
+            },
+            {
+              "name": "Double Stroke Open Roll",
+              "pas_number": 6
+            },
+            {
+              "name": "Single Paradiddle",
+              "pas_number": 16
+            },
+            {
+              "name": "Flam Accent",
+              "pas_number": 21
+            }
+          ],
+          "style": "open, closed, open",
+          "weight_percent": 10,
+          "display": "Rudiments: Single Stroke Roll (PAS 1), Double Stroke Open Roll (PAS 6), Single Paradiddle (PAS 16) and Flam Accent (PAS 21). Open, closed, open. For Snare Drum only. Worth 10% of the score."
+        },
+        {
+          "id": "snare-etude",
+          "type": "etude",
+          "title": "Snare drum etude",
+          "applies_to": [
+            "snare-drum"
+          ],
+          "work": {
+            "title": "EXAMPLE Concert Snare Studies",
+            "composer": "Example, C."
+          },
+          "locator": {
+            "number": "5"
+          },
+          "cuts_status": "entire",
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 108
+          },
+          "weight_percent": 20,
+          "display": "EXAMPLE Concert Snare Studies by Example, C., No. 5: the whole piece. Tempo quarter = 108. For Snare Drum only. Worth 20% of the score."
+        },
+        {
+          "id": "mallet-scales",
+          "type": "scales",
+          "title": "Mallet scales",
+          "applies_to": [
+            "marimba"
+          ],
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "major",
+              "tonics": [
+                "C",
+                "G",
+                "D",
+                "A",
+                "E",
+                "F",
+                "Bb",
+                "Eb",
+                "Ab"
+              ],
+              "octaves": 2
+            }
+          ],
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 96,
+            "strictness": "minimum"
+          },
+          "perform": {
+            "mode": "choose_n",
+            "unit": "tonic",
+            "count": 2,
+            "chosen_by": "judge",
+            "revealed": "in_room"
+          },
+          "weight_percent": 10,
+          "display": "Major scales on C, G, D, A, E, F, Bb, Eb and Ab, 2 octaves. Written pitch. Tempo at least quarter = 96. The judge picks 2 scales in the audition room. For Marimba only. Worth 10% of the score."
+        },
+        {
+          "id": "mallet-etude",
+          "type": "etude",
+          "title": "Mallet etude",
+          "applies_to": [
+            "marimba"
+          ],
+          "work": {
+            "title": "EXAMPLE Two-Mallet Studies",
+            "composer": "Example, D."
+          },
+          "locator": {
+            "number": "17"
+          },
+          "cuts_status": "announced_later",
+          "weight_percent": 20,
+          "display": "EXAMPLE Two-Mallet Studies by Example, D., No. 17: cuts to be announced. For Marimba only. Worth 20% of the score."
+        },
+        {
+          "id": "timpani-1",
+          "type": "etude",
+          "title": "Timpani etude, option 1",
+          "applies_to": [
+            "timpani"
+          ],
+          "work": {
+            "title": "EXAMPLE Timpani Method",
+            "composer": "Example, E."
+          },
+          "locator": {
+            "number": "9"
+          },
+          "cuts_status": "entire",
+          "display": "EXAMPLE Timpani Method by Example, E., No. 9: the whole piece. For Timpani only."
+        },
+        {
+          "id": "timpani-2",
+          "type": "etude",
+          "title": "Timpani etude, option 2, first part",
+          "applies_to": [
+            "timpani"
+          ],
+          "work": {
+            "title": "EXAMPLE Timpani Method",
+            "composer": "Example, E."
+          },
+          "locator": {
+            "number": "14"
+          },
+          "cuts_status": "entire",
+          "display": "EXAMPLE Timpani Method by Example, E., No. 14: the whole piece. For Timpani only."
+        },
+        {
+          "id": "timpani-3",
+          "type": "etude",
+          "title": "Timpani etude, option 2, second part",
+          "applies_to": [
+            "timpani"
+          ],
+          "work": {
+            "title": "EXAMPLE Timpani Method",
+            "composer": "Example, E."
+          },
+          "locator": {
+            "number": "15"
+          },
+          "cuts_status": "entire",
+          "display": "EXAMPLE Timpani Method by Example, E., No. 15: the whole piece. For Timpani only."
+        },
+        {
+          "id": "sight-reading",
+          "type": "sight_reading",
+          "title": "Mallet sight-reading",
+          "applies_to": [
+            "marimba"
+          ],
+          "study_seconds": 30,
+          "weight_percent": 15,
+          "display": "Sight-reading: 30 seconds to study it first. For Marimba only. Worth 15% of the score."
+        }
+      ],
+      "selection_groups": [
+        {
+          "id": "timpani-choice",
+          "choose": 1,
+          "chosen_by": "student",
+          "weight_percent": 25,
+          "options": [
+            [
+              "timpani-1"
+            ],
+            [
+              "timpani-2",
+              "timpani-3"
+            ]
+          ]
+        }
+      ],
+      "submission": {
+        "formats": [
+          "live_in_person"
+        ],
+        "deadline": "2026-10-10",
+        "deadline_kind": "postmark",
+        "deadline_status": "announced",
+        "late_deadline": "2026-10-17",
+        "key_dates": [
+          {
+            "kind": "materials_released",
+            "date": "2026-08-15"
+          },
+          {
+            "kind": "audition_day",
+            "date": "2026-12-05",
+            "location": "Example High School"
+          },
+          {
+            "kind": "event",
+            "date": "2027-03-04",
+            "label": "All-State concert"
+          }
+        ],
+        "submitted_by": "director",
+        "fee": {
+          "amount": 20,
+          "currency": "USD",
+          "per": "instrument",
+          "late_amount": 30
+        },
+        "accompaniment": {
+          "policy": "not_applicable"
+        },
+        "timezone": "America/New_York"
+      },
+      "provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-08-15T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/allstate/percussion.pdf",
+            "kind": "pdf"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/allstate/percussion.pdf"
+        ]
+      },
+      "ensemble_provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-09-01T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/mea/band/audition-information",
+            "kind": "web_page"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/mea/band/audition-information"
+        ]
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "schema_version": "0.1.0",
+      "id": "ZZ/EX/2026-2027/jazz-band/drum-set",
+      "fixture": true,
+      "country": "ZZ",
+      "region": "EX",
+      "cycle": "2026-2027",
+      "ensemble_id": "jazz-band",
+      "ensemble_type": "jazz-band",
+      "level": "high_school",
+      "status": "published",
+      "requirements_status": "complete",
+      "revision": 1,
+      "changelog": [
+        {
+          "revision": 1,
+          "date": "2026-10-01",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "ensemble_revision": 1,
+      "ensemble_changelog": [
+        {
+          "revision": 1,
+          "date": "2026-10-01",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "authority": {
+        "id": "example-mea",
+        "name": "Example Music Educators Association",
+        "url": "https://example.org/mea"
+      },
+      "ensemble": {
+        "name": "Example All-State Jazz Ensemble"
+      },
+      "feeds": [],
+      "candidate": {
+        "label": "Drum Set",
+        "instruments": [
+          "drum-set"
+        ]
+      },
+      "pathway": {
+        "entry": "direct",
+        "stages": []
+      },
+      "eligibility": {
+        "grades": [
+          10,
+          11,
+          12
+        ],
+        "notes": "Students selected for jazz may not also accept a concert band seat."
+      },
+      "requirements": [
+        {
+          "id": "styles",
+          "type": "style_demonstration",
+          "title": "Style demonstration",
+          "styles": [
+            "Medium swing",
+            "Bossa nova",
+            "Funk",
+            "Jazz waltz"
+          ],
+          "duration_measures": 16,
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm_min": 120,
+            "bpm_max": 180,
+            "strictness": "range"
+          },
+          "performed_with": "alone",
+          "display": "Demonstrate these styles: Medium swing, Bossa nova, Funk and Jazz waltz, 16 measures each. Tempo quarter = 120 to 180. Unaccompanied."
+        },
+        {
+          "id": "chart-reading",
+          "type": "other",
+          "title": "Chart reading",
+          "description": "Play time for 32 measures while setting up the ensemble figures written in the example chart.",
+          "performed_with": "backing_track",
+          "backing_track": {
+            "policy": "required",
+            "source": "Example Play-Along, track 7"
+          },
+          "display": "Play time for 32 measures while setting up the ensemble figures written in the example chart. Backing track required: Example Play-Along, track 7."
+        },
+        {
+          "id": "sight-reading",
+          "type": "sight_reading",
+          "title": "Sight-reading",
+          "length_measures": 16,
+          "display": "Sight-reading: 16 measures."
+        }
+      ],
+      "selection_groups": [],
+      "submission": {
+        "formats": [
+          "recorded_video"
+        ],
+        "deadline": "2027-01-05T12:00:00-05:00",
+        "deadline_kind": "upload",
+        "deadline_status": "announced",
+        "key_dates": [
+          {
+            "kind": "window_opens",
+            "date": "2026-11-09"
+          },
+          {
+            "kind": "window_closes",
+            "date": "2027-01-05T12:00:00-05:00"
+          }
+        ],
+        "portal_name": "Example Audition Portal",
+        "portal_url": "https://example.org/mea/jazz/portal",
+        "submitted_by": "director",
+        "fee": {
+          "amount": 20,
+          "currency": "USD",
+          "per": "instrument"
+        },
+        "recording": {
+          "takes": "single_unedited",
+          "editing_allowed": false,
+          "anonymized": true,
+          "file_types": [
+            "mp4",
+            "mov"
+          ],
+          "camera_notes": "Hands, face and instrument visible; no school-identifying clothing."
+        },
+        "backing_track": {
+          "policy": "prohibited",
+          "notes": "Unless a requirement says otherwise."
+        },
+        "click_track": {
+          "policy": "prohibited"
+        },
+        "timezone": "America/New_York"
+      },
+      "provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-10-01T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/mea/jazz/drum-set.pdf",
+            "kind": "pdf"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/mea/jazz/drum-set.pdf"
+        ]
+      },
+      "ensemble_provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-10-01T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/mea/jazz/instructions.pdf",
+            "kind": "pdf",
+            "document_version": "Oct 2026"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/mea/jazz/instructions.pdf"
+        ]
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "schema_version": "0.1.0",
+      "id": "ZZ/EX/2026-2027/jazz-band/saxophone-tenor",
+      "fixture": true,
+      "country": "ZZ",
+      "region": "EX",
+      "cycle": "2026-2027",
+      "ensemble_id": "jazz-band",
+      "ensemble_type": "jazz-band",
+      "level": "high_school",
+      "status": "published",
+      "requirements_status": "complete",
+      "revision": 1,
+      "changelog": [
+        {
+          "revision": 1,
+          "date": "2026-10-01",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "ensemble_revision": 1,
+      "ensemble_changelog": [
+        {
+          "revision": 1,
+          "date": "2026-10-01",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "authority": {
+        "id": "example-mea",
+        "name": "Example Music Educators Association",
+        "url": "https://example.org/mea"
+      },
+      "ensemble": {
+        "name": "Example All-State Jazz Ensemble"
+      },
+      "feeds": [],
+      "candidate": {
+        "label": "Tenor Saxophone",
+        "instruments": [
+          "saxophone-tenor"
+        ]
+      },
+      "pathway": {
+        "entry": "direct",
+        "stages": []
+      },
+      "eligibility": {
+        "grades": [
+          10,
+          11,
+          12
+        ],
+        "notes": "Students selected for jazz may not also accept a concert band seat."
+      },
+      "rotation": {
+        "scheme": "example-jazz-ab",
+        "position": "A",
+        "label": "Rotation A",
+        "length": 2
+      },
+      "requirements": [
+        {
+          "id": "major-scales",
+          "type": "scales",
+          "title": "Major scales",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "major",
+              "tonics": [
+                "Bb",
+                "F",
+                "Eb"
+              ],
+              "octaves": 2
+            }
+          ],
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 120,
+            "strictness": "exact"
+          },
+          "performed_with": "alone",
+          "display": "Major scales on Bb, F and Eb, 2 octaves. Written pitch. Tempo quarter = 120. Unaccompanied."
+        },
+        {
+          "id": "chromatic-scale",
+          "type": "scales",
+          "title": "Full-range chromatic scale",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "chromatic",
+              "range": {
+                "low": "Bb3",
+                "high": "F6"
+              }
+            }
+          ],
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 120,
+            "strictness": "exact"
+          },
+          "articulation": "slur up, tongue down",
+          "performed_with": "alone",
+          "display": "Chromatic scale, from Bb3 to F6. Written pitch. Tempo quarter = 120. Slur up, tongue down. Unaccompanied."
+        },
+        {
+          "id": "etude-1",
+          "type": "etude",
+          "title": "Swing etude",
+          "work": {
+            "title": "EXAMPLE Jazz Etude in Swing",
+            "composer": "Example, F."
+          },
+          "cuts_status": "published",
+          "cuts": [
+            {
+              "from": {
+                "measure": 1
+              },
+              "to": {
+                "measure": 56
+              }
+            }
+          ],
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 160,
+            "strictness": "exact"
+          },
+          "performed_with": "backing_track",
+          "backing_track": {
+            "policy": "required",
+            "source": "Example Play-Along, track 3"
+          },
+          "display": "EXAMPLE Jazz Etude in Swing by Example, F.: from m. 1 to m. 56. Tempo quarter = 160. Backing track required: Example Play-Along, track 3."
+        },
+        {
+          "id": "improvisation",
+          "type": "improvisation",
+          "title": "Improvised solo",
+          "form": "12-bar blues in B-flat, measures 33 to 56 of the etude",
+          "choruses": 2,
+          "within": "etude-1",
+          "performed_with": "backing_track",
+          "backing_track": {
+            "policy": "required",
+            "source": "Example Play-Along, track 3"
+          },
+          "display": "Improvise over 12-bar blues in B-flat, measures 33 to 56 of the etude, 2 choruses. Played within \"Swing etude\". Backing track required: Example Play-Along, track 3."
+        },
+        {
+          "id": "sight-reading",
+          "type": "sight_reading",
+          "title": "Sight-reading",
+          "length_measures": 16,
+          "meters": [
+            "4/4"
+          ],
+          "display": "Sight-reading: 16 measures, in 4/4 time."
+        }
+      ],
+      "selection_groups": [],
+      "submission": {
+        "formats": [
+          "recorded_video"
+        ],
+        "deadline": "2027-01-05T12:00:00-05:00",
+        "deadline_kind": "upload",
+        "deadline_status": "announced",
+        "key_dates": [
+          {
+            "kind": "window_opens",
+            "date": "2026-11-09"
+          },
+          {
+            "kind": "window_closes",
+            "date": "2027-01-05T12:00:00-05:00"
+          }
+        ],
+        "portal_name": "Example Audition Portal",
+        "portal_url": "https://example.org/mea/jazz/portal",
+        "submitted_by": "director",
+        "fee": {
+          "amount": 20,
+          "currency": "USD",
+          "per": "instrument"
+        },
+        "recording": {
+          "takes": "single_unedited",
+          "editing_allowed": false,
+          "anonymized": true,
+          "file_types": [
+            "mp4",
+            "mov"
+          ],
+          "camera_notes": "Hands, face and instrument visible; no school-identifying clothing."
+        },
+        "backing_track": {
+          "policy": "prohibited",
+          "notes": "Unless a requirement says otherwise."
+        },
+        "click_track": {
+          "policy": "prohibited"
+        },
+        "timezone": "America/New_York"
+      },
+      "provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-10-01T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/mea/jazz/tenor-saxophone.pdf",
+            "kind": "pdf",
+            "document_version": "Rotation A"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/mea/jazz/tenor-saxophone.pdf"
+        ]
+      },
+      "ensemble_provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-10-01T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/mea/jazz/instructions.pdf",
+            "kind": "pdf",
+            "document_version": "Oct 2026"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/mea/jazz/instructions.pdf"
+        ]
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "schema_version": "0.1.0",
+      "id": "ZZ/EX/2026-2027/orchestra/violin-1",
+      "fixture": true,
+      "country": "ZZ",
+      "region": "EX",
+      "cycle": "2026-2027",
+      "ensemble_id": "orchestra",
+      "ensemble_type": "orchestra",
+      "level": "high_school",
+      "status": "published",
+      "requirements_status": "complete",
+      "revision": 1,
+      "changelog": [
+        {
+          "revision": 1,
+          "date": "2026-09-07",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "ensemble_revision": 1,
+      "ensemble_changelog": [
+        {
+          "revision": 1,
+          "date": "2026-09-07",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "authority": {
+        "id": "example-mea",
+        "name": "Example Music Educators Association",
+        "url": "https://example.org/mea"
+      },
+      "ensemble": {
+        "name": "Example All-State Orchestra"
+      },
+      "feeds": [],
+      "candidate": {
+        "label": "Violin I",
+        "instruments": [
+          "violin"
+        ],
+        "part": "violin-1"
+      },
+      "pathway": {
+        "entry": "direct",
+        "stages": [
+          {
+            "id": "state-audition",
+            "level": "state",
+            "name": "Example All-State Orchestra Audition",
+            "role": "audition"
+          },
+          {
+            "id": "seating",
+            "level": "state",
+            "name": "Example Seating Audition",
+            "role": "seating"
+          }
+        ]
+      },
+      "eligibility": {
+        "grades": [
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "requirements": [
+        {
+          "id": "scales",
+          "type": "scales",
+          "title": "Three-octave scales",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "major",
+              "tonics": [
+                "G",
+                "A",
+                "Bb",
+                "C",
+                "D"
+              ],
+              "octaves": 3
+            },
+            {
+              "scale": "melodic_minor",
+              "tonics": [
+                "G",
+                "A",
+                "Bb",
+                "C",
+                "D"
+              ],
+              "octaves": 3
+            }
+          ],
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 72,
+            "strictness": "minimum"
+          },
+          "perform": {
+            "mode": "choose_n",
+            "option_sets": [
+              [
+                "G"
+              ],
+              [
+                "A"
+              ],
+              [
+                "Bb"
+              ],
+              [
+                "C"
+              ],
+              [
+                "D"
+              ]
+            ],
+            "chosen_by": "draw",
+            "revealed": "in_room"
+          },
+          "weight_percent": 30,
+          "display": "Major scales on G, A, Bb, C and D, 3 octaves; and melodic minor scales on G, A, Bb, C and D, 3 octaves. Written pitch. Tempo at least quarter = 72. Perform one of G, A, Bb, C or D, chosen by a random draw in the audition room. Worth 30% of the score."
+        },
+        {
+          "id": "excerpt-1",
+          "type": "ensemble_excerpt",
+          "title": "Orchestral excerpt",
+          "literature": "orchestral",
+          "work": {
+            "title": "EXAMPLE Symphony No. 1",
+            "composer": "Example, G."
+          },
+          "part": "Violin I",
+          "locator": {
+            "movement": "I. Allegro"
+          },
+          "cuts_status": "published",
+          "cuts": [
+            {
+              "from": {
+                "measure": 1
+              },
+              "to": {
+                "measure": 24
+              }
+            }
+          ],
+          "tempo": {
+            "beat_unit": "half",
+            "bpm": 92
+          },
+          "weight_percent": 70,
+          "display": "Orchestral excerpt: EXAMPLE Symphony No. 1 by Example, G., Violin I part, I. Allegro: from m. 1 to m. 24. Tempo half = 92. Worth 70% of the score."
+        },
+        {
+          "id": "seating-excerpt",
+          "type": "ensemble_excerpt",
+          "title": "Seating excerpt",
+          "stage": "seating",
+          "literature": "orchestral",
+          "work": {
+            "title": "EXAMPLE Concert Overture",
+            "composer": "Example, H."
+          },
+          "part": "Violin I",
+          "cuts_status": "published",
+          "cuts": [
+            {
+              "from": {
+                "rehearsal": "A"
+              },
+              "to": {
+                "rehearsal": "C"
+              }
+            }
+          ],
+          "display": "Orchestral excerpt: EXAMPLE Concert Overture by Example, H., Violin I part: from rehearsal A to rehearsal C. At the Example Seating Audition stage."
+        }
+      ],
+      "selection_groups": [],
+      "submission": {
+        "formats": [
+          "live_in_person"
+        ],
+        "deadline": "2026-10-01",
+        "deadline_kind": "postmark",
+        "deadline_status": "announced",
+        "late_deadline": "2026-10-08",
+        "key_dates": [
+          {
+            "kind": "materials_released",
+            "date": "2026-09-07"
+          },
+          {
+            "kind": "audition_day",
+            "date": "2026-11-14",
+            "location": "Example High School"
+          }
+        ],
+        "submitted_by": "director",
+        "fee": {
+          "amount": 25,
+          "currency": "USD",
+          "per": "student",
+          "late_amount": 35
+        },
+        "timezone": "America/New_York"
+      },
+      "provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-09-07T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/mea/orchestra/violin-1.pdf",
+            "kind": "pdf"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/mea/orchestra/violin-1.pdf"
+        ]
+      },
+      "ensemble_provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-09-07T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/mea/orchestra/auditions",
+            "kind": "web_page"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/mea/orchestra/auditions"
+        ]
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "schema_version": "0.1.0",
+      "id": "ZZ/EX/2026-2027/orchestra/violin-2",
+      "fixture": true,
+      "country": "ZZ",
+      "region": "EX",
+      "cycle": "2026-2027",
+      "ensemble_id": "orchestra",
+      "ensemble_type": "orchestra",
+      "level": "high_school",
+      "status": "published",
+      "requirements_status": "complete",
+      "revision": 1,
+      "changelog": [
+        {
+          "revision": 1,
+          "date": "2026-09-07",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "ensemble_revision": 1,
+      "ensemble_changelog": [
+        {
+          "revision": 1,
+          "date": "2026-09-07",
+          "kind": "initial",
+          "summary": "Initial entry."
+        }
+      ],
+      "authority": {
+        "id": "example-mea",
+        "name": "Example Music Educators Association",
+        "url": "https://example.org/mea"
+      },
+      "ensemble": {
+        "name": "Example All-State Orchestra"
+      },
+      "feeds": [],
+      "candidate": {
+        "label": "Violin II",
+        "instruments": [
+          "violin"
+        ],
+        "part": "violin-2"
+      },
+      "pathway": {
+        "entry": "direct",
+        "stages": [
+          {
+            "id": "state-audition",
+            "level": "state",
+            "name": "Example All-State Orchestra Audition",
+            "role": "audition"
+          },
+          {
+            "id": "seating",
+            "level": "state",
+            "name": "Example Seating Audition",
+            "role": "seating"
+          }
+        ]
+      },
+      "eligibility": {
+        "grades": [
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "requirements": [
+        {
+          "id": "scales",
+          "type": "scales",
+          "title": "Two-octave scales",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "major",
+              "tonics": [
+                "D",
+                "Eb",
+                "F"
+              ],
+              "octaves": 2
+            }
+          ],
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 72,
+            "strictness": "minimum"
+          },
+          "weight_percent": 40,
+          "display": "Major scales on D, Eb and F, 2 octaves. Written pitch. Tempo at least quarter = 72. Worth 40% of the score."
+        },
+        {
+          "id": "excerpt-1",
+          "type": "ensemble_excerpt",
+          "title": "Orchestral excerpt",
+          "literature": "orchestral",
+          "work": {
+            "title": "EXAMPLE Serenade for Strings",
+            "composer": "Example, J."
+          },
+          "part": "Violin II",
+          "cuts_status": "published",
+          "cuts": [
+            {
+              "from": {
+                "measure": 9
+              },
+              "to": {
+                "measure": 40
+              }
+            }
+          ],
+          "weight_percent": 60,
+          "display": "Orchestral excerpt: EXAMPLE Serenade for Strings by Example, J., Violin II part: from m. 9 to m. 40. Worth 60% of the score."
+        }
+      ],
+      "selection_groups": [],
+      "submission": {
+        "formats": [
+          "recorded_audio"
+        ],
+        "deadline": "2026-10-01T23:59:00-04:00",
+        "deadline_kind": "upload",
+        "deadline_status": "announced",
+        "key_dates": [
+          {
+            "kind": "window_opens",
+            "date": "2026-09-07"
+          },
+          {
+            "kind": "results_posted",
+            "date": "2026-10-20"
+          }
+        ],
+        "portal_name": "Example Audition Portal",
+        "portal_url": "https://example.org/mea/orchestra/portal",
+        "submitted_by": "student",
+        "fee": {
+          "amount": 25,
+          "currency": "USD",
+          "per": "student"
+        },
+        "recording": {
+          "takes": "per_item",
+          "editing_allowed": false,
+          "anonymized": true,
+          "file_types": [
+            "mp3",
+            "wav",
+            "m4a"
+          ]
+        },
+        "accompaniment": {
+          "policy": "prohibited"
+        },
+        "timezone": "America/New_York"
+      },
+      "provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-09-07T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/mea/orchestra/violin-2.pdf",
+            "kind": "pdf"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/mea/orchestra/violin-2.pdf"
+        ]
+      },
+      "ensemble_provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-09-07T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/mea/orchestra/auditions",
+            "kind": "web_page"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/mea/orchestra/auditions"
+        ]
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "schema_version": "0.1.0",
+      "id": "ZZ/EX/2026-2027/wind-ensemble/flute",
+      "fixture": true,
+      "country": "ZZ",
+      "region": "EX",
+      "cycle": "2026-2027",
+      "ensemble_id": "wind-ensemble",
+      "ensemble_type": "concert-band",
+      "level": "high_school",
+      "status": "published",
+      "requirements_status": "not_announced",
+      "revision": 1,
+      "changelog": [
+        {
+          "revision": 1,
+          "date": "2026-11-01",
+          "kind": "initial",
+          "summary": "Placeholder until requirements are posted."
+        }
+      ],
+      "ensemble_revision": 1,
+      "ensemble_changelog": [
+        {
+          "revision": 1,
+          "date": "2026-11-01",
+          "kind": "initial",
+          "summary": "Ensemble announced; requirements not yet posted."
+        }
+      ],
+      "authority": {
+        "id": "example-mea",
+        "name": "Example Music Educators Association",
+        "url": "https://example.org/mea"
+      },
+      "ensemble": {
+        "name": "Example All-State Wind Ensemble"
+      },
+      "feeds": [],
+      "candidate": {
+        "label": "Flute",
+        "instruments": [
+          "flute"
+        ]
+      },
+      "pathway": {
+        "entry": "direct",
+        "stages": []
+      },
+      "requirements": [],
+      "selection_groups": [],
+      "submission": {
+        "formats": [
+          "not_announced"
+        ],
+        "deadline": null,
+        "deadline_status": "not_announced",
+        "timezone": "America/New_York"
+      },
+      "provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-11-01T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/mea/wind-ensemble",
+            "kind": "web_page"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/mea/wind-ensemble"
+        ]
+      },
+      "ensemble_provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-11-01T12:00:00Z",
+        "sources": [
+          {
+            "url": "https://example.org/mea/wind-ensemble",
+            "kind": "web_page"
+          }
+        ],
+        "source_urls": [
+          "https://example.org/mea/wind-ensemble"
+        ]
+      },
+      "verification_status": "unverified"
+    }
+  ]
+}

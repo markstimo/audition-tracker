@@ -1,12 +1,41 @@
 import { readdir, readFile, stat } from "node:fs/promises";
-import { basename, dirname, join, relative, resolve, sep } from "node:path";
+import { basename, dirname, extname, join, relative, resolve, sep } from "node:path";
 import { parse, parseAllDocuments, visit } from "yaml";
-import { REPO_ROOT } from "./config.mjs";
+import { MAX_DATA_FILE_BYTES, REPO_ROOT } from "./config.mjs";
 
 const COUNTRY = /^[A-Z]{2}$/;
 const REGION = /^[A-Z0-9]{1,3}$/;
 const CYCLE = /^[0-9]{4}-[0-9]{4}$/;
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+
+const FORBIDDEN_EXTENSIONS = new Set([
+  ".pdf",
+  ".png",
+  ".jpg",
+  ".jpeg",
+  ".gif",
+  ".webp",
+  ".tif",
+  ".tiff",
+  ".svg",
+  ".bmp",
+  ".heic",
+  ".mp3",
+  ".wav",
+  ".m4a",
+  ".aac",
+  ".flac",
+  ".ogg",
+  ".aiff",
+  ".musicxml",
+  ".mxl",
+  ".mscz",
+  ".mscx",
+  ".mid",
+  ".midi",
+  ".ly",
+  ".ily",
+]);
 
 // A data root is `data/`, `fixtures/valid/`, or one `fixtures/invalid/<case>/`.
 // Any path inside one validates against the whole root, reported for the path.
@@ -78,14 +107,26 @@ function parseYaml(text) {
   return { problems, data: doc.toJS() };
 }
 
+export function isForbiddenFile(abs) {
+  return FORBIDDEN_EXTENSIONS.has(extname(abs).toLowerCase());
+}
+
 // Returns every YAML file under the root, classified by its position in the
-// tree, plus E101/E103 problems found while loading.
+// tree, plus E101/E103/E107 problems found while loading.
 export async function loadDataRoot(root) {
   const files = [];
   const issues = [];
   for (const abs of await walk(root)) {
     const segments = relative(root, abs).split(sep);
     const shown = displayPath(abs);
+    const info = await stat(abs);
+    if (isForbiddenFile(abs)) {
+      issues.push({ code: "E107", file: shown, abs, message: "is a forbidden file type; store citations and source URLs only" });
+      continue;
+    }
+    if (/\.ya?ml$/.test(abs) && info.size > MAX_DATA_FILE_BYTES) {
+      issues.push({ code: "E107", file: shown, abs, message: `is larger than ${MAX_DATA_FILE_BYTES} bytes` });
+    }
     if (!/\.ya?ml$/.test(abs)) continue;
     const place = classify(segments);
     if (!place) {

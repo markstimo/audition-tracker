@@ -1,0 +1,21 @@
+schema_version: "0.1.0"
+fixture: true
+country: ZZ
+region: QQ
+name: Example Region
+timezone: America/New_York
+authorities:
+  - id: example-mea
+    name: Example Music Educators Association
+    url: https://example.org/mea
+allowed_source_prefixes:
+  - https://example.org/
+rotations:
+  - scheme: example-ab
+    positions: [A, B]
+    anchor: { cycle: "2026-2027", position: A }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-09-15T12:00:00Z"
+  sources:
+    - { url: "https://example.org/mea/all-state", kind: web_page }

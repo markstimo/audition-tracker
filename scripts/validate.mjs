@@ -1,18 +1,29 @@
 #!/usr/bin/env node
 // Validates audition data. Exit 0 with no errors, 1 with errors, 2 on a usage
 // or internal failure.
-// Usage: node scripts/validate.mjs [paths...] [--format=text|github|json]
+// Usage: node scripts/validate.mjs [paths...] [--strict] [--now=<ISO>] [--changed-since=<ref>] [--format=text|github|json]
 import { existsSync } from "node:fs";
+import { refExists } from "./lib/git.mjs";
 import { validateTarget } from "./lib/rules.mjs";
 
-const USAGE = "usage: node scripts/validate.mjs [paths...] [--format=text|github|json]";
+const USAGE =
+  "usage: node scripts/validate.mjs [paths...] [--strict] [--now=<ISO>] [--changed-since=<ref>] [--format=text|github|json]";
 
 function parseArgs(argv) {
-  const options = { paths: [], format: "text" };
+  const options = { paths: [], format: "text", strict: false, now: undefined, changedSince: undefined };
   for (const arg of argv) {
-    if (arg.startsWith("--format=")) {
+    if (arg === "--strict") options.strict = true;
+    else if (arg.startsWith("--format=")) {
       options.format = arg.slice("--format=".length);
       if (!["text", "github", "json"].includes(options.format)) throw new Error(`unknown format "${options.format}"`);
+    } else if (arg.startsWith("--now=")) {
+      const value = arg.slice("--now=".length);
+      const now = new Date(value);
+      if (Number.isNaN(now.getTime())) throw new Error(`invalid --now value "${value}"`);
+      options.now = now;
+    } else if (arg.startsWith("--changed-since=")) {
+      options.changedSince = arg.slice("--changed-since=".length);
+      if (!options.changedSince) throw new Error("--changed-since needs a ref");
     } else if (arg.startsWith("--")) {
       throw new Error(`unknown option "${arg}"`);
     } else {
@@ -55,6 +66,10 @@ async function main() {
     console.error(`${error.message}\n${USAGE}`);
     process.exit(2);
   }
+  if (options.changedSince && !refExists(options.changedSince)) {
+    console.error(`no such ref: ${options.changedSince}`);
+    process.exit(2);
+  }
   const missing = options.paths.filter((path) => !existsSync(path));
   if (missing.length) {
     console.error(`no such path: ${missing.join(", ")}`);
@@ -64,7 +79,7 @@ async function main() {
   const seen = new Set();
   const issues = [];
   for (const path of options.paths) {
-    for (const issue of (await validateTarget(path)).issues) {
+    for (const issue of (await validateTarget(path, options)).issues) {
       const key = `${issue.file}|${issue.path}|${issue.code}|${issue.message}`;
       if (!seen.has(key)) {
         seen.add(key);

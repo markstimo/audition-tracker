@@ -28,6 +28,13 @@ export function resolvePacket({ region, ensemble, candidate, place, vocab }) {
     const scheme = (region.rotations ?? []).find((entry) => entry.scheme === candidate.rotation.scheme);
     if (!scheme) {
       issues.push({ code: "E204", target: "candidate", path: "/rotation/scheme", message: `rotation scheme "${candidate.rotation.scheme}" is not defined in _region.yaml` });
+    } else if (!scheme.positions.includes(candidate.rotation.position)) {
+      issues.push({
+        code: "E204",
+        target: "candidate",
+        path: "/rotation/position",
+        message: `rotation position "${candidate.rotation.position}" is not one of ${scheme.positions.join(", ")}`,
+      });
     } else {
       rotation = { ...candidate.rotation, length: scheme.positions.length };
     }

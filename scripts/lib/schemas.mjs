@@ -8,6 +8,8 @@ export const SOURCE_SCHEMA_NAMES = ["defs", "vocab", "region", "ensemble", "cand
 
 export const SOURCE_SCHEMA_DIR = join(REPO_ROOT, "schemas", "source");
 export const PUBLISHED_SCHEMA_PATH = join(REPO_ROOT, "schemas", "audition-packet.schema.json");
+export const API_SCHEMA_DIR = join(REPO_ROOT, "schemas", "api", "v1");
+export const API_SCHEMA_NAMES = ["index", "bundle"];
 
 export function sourceSchemaId(name) {
   return new URL(`schemas/source/${name}.schema.json`, SCHEMA_BASE_URL).href;
@@ -15,6 +17,10 @@ export function sourceSchemaId(name) {
 
 export function publishedSchemaId(version = SCHEMA_VERSION) {
   return new URL(`schemas/v${version}/audition-packet.schema.json`, SCHEMA_BASE_URL).href;
+}
+
+export function apiSchemaId(name) {
+  return new URL(`schemas/api/v1/${name}.schema.json`, SCHEMA_BASE_URL).href;
 }
 
 export function createAjv() {
@@ -42,6 +48,15 @@ export async function loadSourceSchemas() {
 
 export async function loadPublishedSchema() {
   return readJson(PUBLISHED_SCHEMA_PATH);
+}
+
+export async function loadApiSchemas() {
+  const schemas = {};
+  for (const name of API_SCHEMA_NAMES) {
+    const schema = await readJson(join(API_SCHEMA_DIR, `${name}.schema.json`));
+    schemas[name] = { $id: apiSchemaId(name), ...schema };
+  }
+  return schemas;
 }
 
 export async function closedValidators() {

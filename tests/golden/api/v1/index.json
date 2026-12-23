@@ -1,0 +1,376 @@
+{
+  "api": "v1",
+  "schema_version": "0.1.0",
+  "generated_at": "2026-12-23T17:00:00Z",
+  "source_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "last_source_check": null,
+  "links": {
+    "packet_schema": "../../schemas/v0.1.0/audition-packet.schema.json",
+    "instruments": "vocab/instruments.json",
+    "parts": "vocab/parts.json",
+    "voice_parts": "vocab/voice-parts.json",
+    "verifiers": "vocab/verifiers.json"
+  },
+  "regions": [
+    {
+      "country": "ZZ",
+      "region": "EX",
+      "name": "Example Region",
+      "cycles": [
+        {
+          "cycle": "2026-2027",
+          "bundle_url": "bundles/ZZ/EX/2026-2027.json",
+          "bundle_sha256": "8c94f989b8108ff7c3ebd1d73059c60ed9a7ff1afffd8a9a3d6a84964df0324b",
+          "packet_count": 9,
+          "verification": {
+            "unverified": 9,
+            "llm_extracted": 0,
+            "human_verified": 0
+          },
+          "ensembles": [
+            {
+              "ensemble_id": "choir",
+              "ensemble_type": "choir",
+              "level": "high_school",
+              "name": "Example All-State Choir",
+              "authority": {
+                "name": "Example Choral Directors Association",
+                "url": "https://example.org/cda"
+              },
+              "revision": 1,
+              "submission": {
+                "formats": [
+                  "varies_by_district"
+                ],
+                "deadline": null,
+                "deadline_status": "varies_by_district",
+                "deadline_kind": null,
+                "late_deadline": null,
+                "timezone": "America/New_York",
+                "portal_url": null,
+                "backing_track": "unspecified",
+                "click_track": "unspecified"
+              },
+              "provenance": {
+                "verification_status": "unverified",
+                "retrieved_at": "2026-09-07T12:00:00Z",
+                "source_urls": [
+                  "https://example.org/cda/all-state"
+                ]
+              },
+              "fed_by": [],
+              "candidates": [
+                {
+                  "id": "ZZ/EX/2026-2027/choir/soprano-1",
+                  "label": "Soprano I",
+                  "instruments": [],
+                  "voice_parts": [
+                    "soprano-1"
+                  ],
+                  "part": null,
+                  "status": "published",
+                  "requirements_status": "complete",
+                  "revision": 1,
+                  "packet_sha256": "1d540ef187abf9ba0c157270e4c94bc2c89b30719bff2ebf6ac1dbc607da56f7",
+                  "content_sha256": "61d5647762ea9c030407e68b6d8d6dbaa2b768f40b7236d1f1ef48187e1e4337",
+                  "verification_status": "unverified",
+                  "retrieved_at": "2026-09-10T12:00:00Z",
+                  "fixture": true
+                }
+              ]
+            },
+            {
+              "ensemble_id": "concert-band",
+              "ensemble_type": "concert-band",
+              "level": "high_school",
+              "name": "Example All-State Band",
+              "authority": {
+                "name": "Example Music Educators Association",
+                "url": "https://example.org/mea"
+              },
+              "revision": 2,
+              "submission": {
+                "formats": [
+                  "live_in_person"
+                ],
+                "deadline": "2026-10-10",
+                "deadline_status": "announced",
+                "deadline_kind": "postmark",
+                "late_deadline": "2026-10-17",
+                "timezone": "America/New_York",
+                "portal_url": null,
+                "backing_track": "unspecified",
+                "click_track": "unspecified"
+              },
+              "provenance": {
+                "verification_status": "unverified",
+                "retrieved_at": "2026-09-01T12:00:00Z",
+                "source_urls": [
+                  "https://example.org/mea/band/audition-information"
+                ]
+              },
+              "fed_by": [],
+              "candidates": [
+                {
+                  "id": "ZZ/EX/2026-2027/concert-band/clarinet",
+                  "label": "B-flat Clarinet",
+                  "instruments": [
+                    "clarinet-bb"
+                  ],
+                  "voice_parts": [],
+                  "part": null,
+                  "status": "published",
+                  "requirements_status": "complete",
+                  "revision": 2,
+                  "packet_sha256": "7bfd6bfa9074b79cbd98050d26b5716f859f9ca4ed44124451355bfbbb394822",
+                  "content_sha256": "08e7eb1df4812ce19d7d342292e51c6b0c5c6182adb01b4f21ed52881723f91b",
+                  "verification_status": "unverified",
+                  "retrieved_at": "2026-09-15T14:00:00Z",
+                  "fixture": true
+                },
+                {
+                  "id": "ZZ/EX/2026-2027/concert-band/oboe",
+                  "label": "Oboe",
+                  "instruments": [
+                    "oboe"
+                  ],
+                  "voice_parts": [],
+                  "part": null,
+                  "status": "published",
+                  "requirements_status": "complete",
+                  "revision": 1,
+                  "packet_sha256": "068bce209f24e4452be70ac7a4e0d51096140cbb0d9316c9c79e944eed3e5525",
+                  "content_sha256": "14a131e697cf9f365275df5afa1bbcffa3e7f3669419a5b2eefc9d8289c4a5db",
+                  "verification_status": "unverified",
+                  "retrieved_at": "2026-08-15T12:00:00Z",
+                  "fixture": true
+                },
+                {
+                  "id": "ZZ/EX/2026-2027/concert-band/percussion",
+                  "label": "Percussion",
+                  "instruments": [
+                    "snare-drum",
+                    "marimba",
+                    "timpani"
+                  ],
+                  "voice_parts": [],
+                  "part": null,
+                  "status": "published",
+                  "requirements_status": "complete",
+                  "revision": 1,
+                  "packet_sha256": "79636cf8128a3be8e44a21e29386e6d956237ad0c650decefbee00326f9a5b6a",
+                  "content_sha256": "c3e2ea1fefa77c261b32cb702973e687e4d093a991d7edb90f88e8a10f0c6199",
+                  "verification_status": "unverified",
+                  "retrieved_at": "2026-08-15T12:00:00Z",
+                  "fixture": true
+                }
+              ]
+            },
+            {
+              "ensemble_id": "jazz-band",
+              "ensemble_type": "jazz-band",
+              "level": "high_school",
+              "name": "Example All-State Jazz Ensemble",
+              "authority": {
+                "name": "Example Music Educators Association",
+                "url": "https://example.org/mea"
+              },
+              "revision": 1,
+              "submission": {
+                "formats": [
+                  "recorded_video"
+                ],
+                "deadline": "2027-01-05T12:00:00-05:00",
+                "deadline_status": "announced",
+                "deadline_kind": "upload",
+                "late_deadline": null,
+                "timezone": "America/New_York",
+                "portal_url": "https://example.org/mea/jazz/portal",
+                "backing_track": "prohibited",
+                "click_track": "prohibited"
+              },
+              "provenance": {
+                "verification_status": "unverified",
+                "retrieved_at": "2026-10-01T12:00:00Z",
+                "source_urls": [
+                  "https://example.org/mea/jazz/instructions.pdf"
+                ]
+              },
+              "fed_by": [],
+              "candidates": [
+                {
+                  "id": "ZZ/EX/2026-2027/jazz-band/drum-set",
+                  "label": "Drum Set",
+                  "instruments": [
+                    "drum-set"
+                  ],
+                  "voice_parts": [],
+                  "part": null,
+                  "status": "published",
+                  "requirements_status": "complete",
+                  "revision": 1,
+                  "packet_sha256": "539152e3655c5245fc9e1ac6e626bf6ee32abce207038f197e9611c78cb80b1d",
+                  "content_sha256": "c15b0cd59ee7e666cd7ac222f09f1fb49cbcabf489106495d230725ce40e8f92",
+                  "verification_status": "unverified",
+                  "retrieved_at": "2026-10-01T12:00:00Z",
+                  "fixture": true
+                },
+                {
+                  "id": "ZZ/EX/2026-2027/jazz-band/saxophone-tenor",
+                  "label": "Tenor Saxophone",
+                  "instruments": [
+                    "saxophone-tenor"
+                  ],
+                  "voice_parts": [],
+                  "part": null,
+                  "status": "published",
+                  "requirements_status": "complete",
+                  "revision": 1,
+                  "packet_sha256": "c3f7dc6435fb3255f6766e2fc95277687cfbb718789e765802e61d5bd19905a0",
+                  "content_sha256": "12e3e14e986a5b94ae6ec470a140beb53c6aee96b7ffb918d0766af2f18ed309",
+                  "verification_status": "unverified",
+                  "retrieved_at": "2026-10-01T12:00:00Z",
+                  "fixture": true
+                }
+              ]
+            },
+            {
+              "ensemble_id": "orchestra",
+              "ensemble_type": "orchestra",
+              "level": "high_school",
+              "name": "Example All-State Orchestra",
+              "authority": {
+                "name": "Example Music Educators Association",
+                "url": "https://example.org/mea"
+              },
+              "revision": 1,
+              "submission": {
+                "formats": [
+                  "live_in_person"
+                ],
+                "deadline": "2026-10-01",
+                "deadline_status": "announced",
+                "deadline_kind": "postmark",
+                "late_deadline": "2026-10-08",
+                "timezone": "America/New_York",
+                "portal_url": null,
+                "backing_track": "unspecified",
+                "click_track": "unspecified"
+              },
+              "provenance": {
+                "verification_status": "unverified",
+                "retrieved_at": "2026-09-07T12:00:00Z",
+                "source_urls": [
+                  "https://example.org/mea/orchestra/auditions"
+                ]
+              },
+              "fed_by": [
+                "ZZ/EX/2026-2027/concert-band/oboe"
+              ],
+              "candidates": [
+                {
+                  "id": "ZZ/EX/2026-2027/orchestra/violin-1",
+                  "label": "Violin I",
+                  "instruments": [
+                    "violin"
+                  ],
+                  "voice_parts": [],
+                  "part": "violin-1",
+                  "status": "published",
+                  "requirements_status": "complete",
+                  "revision": 1,
+                  "packet_sha256": "22cbc9ce855d40c1b48c2d88091b2cfc2f5a69f39ab959871e477ac266420721",
+                  "content_sha256": "3419c25eaa00cb2921819726b91ec4967bdb3b2335c5cd4211acfc25868724b2",
+                  "verification_status": "unverified",
+                  "retrieved_at": "2026-09-07T12:00:00Z",
+                  "fixture": true
+                },
+                {
+                  "id": "ZZ/EX/2026-2027/orchestra/violin-2",
+                  "label": "Violin II",
+                  "instruments": [
+                    "violin"
+                  ],
+                  "voice_parts": [],
+                  "part": "violin-2",
+                  "status": "published",
+                  "requirements_status": "complete",
+                  "revision": 1,
+                  "packet_sha256": "0ce0ba1d04dec191de522fd497d790632bab4f2e709d7230e47894904abdf3d6",
+                  "content_sha256": "51c92bc1fe03b04c9c84677d82bd4ccdf3a9b0e01fcae73db2d6de195b51c818",
+                  "verification_status": "unverified",
+                  "retrieved_at": "2026-09-07T12:00:00Z",
+                  "fixture": true,
+                  "submission": {
+                    "formats": [
+                      "recorded_audio"
+                    ],
+                    "deadline": "2026-10-01T23:59:00-04:00",
+                    "deadline_status": "announced",
+                    "deadline_kind": "upload",
+                    "late_deadline": null,
+                    "timezone": "America/New_York",
+                    "portal_url": "https://example.org/mea/orchestra/portal",
+                    "backing_track": "unspecified",
+                    "click_track": "unspecified"
+                  }
+                }
+              ]
+            },
+            {
+              "ensemble_id": "wind-ensemble",
+              "ensemble_type": "concert-band",
+              "level": "high_school",
+              "name": "Example All-State Wind Ensemble",
+              "authority": {
+                "name": "Example Music Educators Association",
+                "url": "https://example.org/mea"
+              },
+              "revision": 1,
+              "submission": {
+                "formats": [
+                  "not_announced"
+                ],
+                "deadline": null,
+                "deadline_status": "not_announced",
+                "deadline_kind": null,
+                "late_deadline": null,
+                "timezone": "America/New_York",
+                "portal_url": null,
+                "backing_track": "unspecified",
+                "click_track": "unspecified"
+              },
+              "provenance": {
+                "verification_status": "unverified",
+                "retrieved_at": "2026-11-01T12:00:00Z",
+                "source_urls": [
+                  "https://example.org/mea/wind-ensemble"
+                ]
+              },
+              "fed_by": [],
+              "candidates": [
+                {
+                  "id": "ZZ/EX/2026-2027/wind-ensemble/flute",
+                  "label": "Flute",
+                  "instruments": [
+                    "flute"
+                  ],
+                  "voice_parts": [],
+                  "part": null,
+                  "status": "published",
+                  "requirements_status": "not_announced",
+                  "revision": 1,
+                  "packet_sha256": "763899478d9632bca225a6607660419344ff36bf63abff147e221328fbe815b3",
+                  "content_sha256": "56c7bb4efc57c169a82203735a0430a53f50c3555d7e91eb4026c92480239fc3",
+                  "verification_status": "unverified",
+                  "retrieved_at": "2026-11-01T12:00:00Z",
+                  "fixture": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+schema_version: "0.1.0"
+id: ZZ/EX/2026-2027/concert-band/clarinet
+fixture: true
+status: published
+requirements_status: complete
+revision: 1
+candidate:
+  label: "B-flat Clarinet"
+  instruments: [clarinet-zz]
+requirements:
+  - id: sight-reading
+    type: sight_reading
+    title: "Sight-reading"
+    study_seconds: 30
+changelog:
+  - { revision: 1, date: "2026-09-01", kind: initial, summary: "Initial entry." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-09-15T12:00:00Z"
+  sources:
+    - { url: "https://example.org/mea/clarinet", kind: web_page }
