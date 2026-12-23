@@ -1,0 +1,34 @@
+schema_version: "0.1.0"
+id: ZZ/EX/2026-2027/jazz-band/drum-set
+fixture: true
+status: published
+requirements_status: complete
+revision: 1
+candidate:
+  label: Drum Set
+  instruments: [drum-set]
+requirements:
+  - id: styles
+    type: style_demonstration
+    title: "Style demonstration"
+    styles: [Medium swing, Bossa nova, Funk, Jazz waltz]
+    duration_measures: 16
+    tempo: { beat_unit: quarter, bpm_min: 120, bpm_max: 180, strictness: range }
+    performed_with: alone
+  - id: chart-reading
+    type: other
+    title: "Chart reading"
+    description: "Play time for 32 measures while setting up the ensemble figures written in the example chart."
+    performed_with: backing_track
+    backing_track: { policy: required, source: "Example Play-Along, track 7" }
+  - id: sight-reading
+    type: sight_reading
+    title: "Sight-reading"
+    length_measures: 16
+changelog:
+  - { revision: 1, date: "2026-10-01", kind: initial, summary: "Initial entry." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-10-01T12:00:00Z"
+  sources:
+    - { url: "https://example.org/mea/jazz/drum-set.pdf", kind: pdf }

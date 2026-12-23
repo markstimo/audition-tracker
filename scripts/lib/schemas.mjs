@@ -20,7 +20,7 @@ export function publishedSchemaId(version = SCHEMA_VERSION) {
 export function createAjv() {
   // strictRequired cannot see properties declared on a parent schema from
   // inside anyOf/then branches, so it rejects valid conditional requirements.
-  const ajv = new Ajv2020({ strict: true, strictRequired: false, allErrors: true });
+  const ajv = new Ajv2020({ strict: true, strictRequired: false, allErrors: true, verbose: true });
   addFormats(ajv);
   return ajv;
 }

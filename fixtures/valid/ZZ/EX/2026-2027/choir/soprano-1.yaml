@@ -1,0 +1,49 @@
+# The audition piece rotates on a four-year cycle. The requirements reached
+# the project by email, so the source has no URL.
+schema_version: "0.1.0"
+id: ZZ/EX/2026-2027/choir/soprano-1
+fixture: true
+status: published
+requirements_status: complete
+revision: 1
+candidate:
+  label: Soprano I
+  voice_parts: [soprano-1]
+rotation:
+  scheme: example-choir-4yr
+  position: "1"
+  label: Year 1
+requirements:
+  - id: quartet-excerpt
+    type: vocal_excerpt
+    title: "Audition piece"
+    work: { title: "EXAMPLE Choral Piece", composer: "Example, K." }
+    part_keys:
+      - { voice_parts: [soprano-1, tenor-1], key: Bb major }
+    language: English
+    cuts_status: judge_selected
+    performed_with: quartet
+    weight_percent: 70
+  - id: range
+    type: vocal_range
+    title: "Range check"
+    low: A3
+    high: A5
+    demonstrated_by: student_choice_vocalise
+    purpose: placement
+  - id: sight-reading
+    type: sight_reading
+    title: "Sight-singing"
+    length_measures: 8
+    keys: [Eb major]
+    meters: ["4/4", "3/4"]
+    study_seconds: 30
+    criteria: "One octave range; steps and skips within the tonic triad; quarter, half and eighth notes."
+    weight_percent: 30
+changelog:
+  - { revision: 1, date: "2026-09-10", kind: initial, summary: "Initial entry." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-09-10T12:00:00Z"
+  sources:
+    - { kind: email, received_from_org: Example Choral Directors Association, received_at: "2026-09-07" }

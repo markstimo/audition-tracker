@@ -1,0 +1,37 @@
+schema_version: "0.1.0"
+fixture: true
+ensemble_type: concert-band
+level: high_school
+ensemble:
+  name: Example All-State Band
+feeds: []
+authority: example-mea
+pathway:
+  entry: qualifying_stage
+  stages:
+    - { id: district, level: district, name: Example District Band Festival, role: prerequisite }
+    - { id: state-audition, level: state, name: Example All-State Audition, role: audition }
+eligibility:
+  grades: [9, 10, 11, 12]
+submission:
+  formats: [live_in_person]
+  deadline: "2026-10-10"
+  deadline_kind: postmark
+  deadline_status: announced
+  late_deadline: "2026-10-17"
+  key_dates:
+    - { kind: materials_released, date: "2026-08-15" }
+    - { kind: audition_day, date: "2026-12-05", location: Example High School }
+    - { kind: event, date: "2027-03-04", label: All-State concert }
+  submitted_by: director
+  fee: { amount: 20, currency: USD, per: instrument, late_amount: 30 }
+  accompaniment: { policy: not_applicable }
+revision: 2
+changelog:
+  - { revision: 2, date: "2026-09-01", kind: date_change, summary: "Late postmark deadline extended by one week." }
+  - { revision: 1, date: "2026-08-01", kind: initial, summary: "Initial entry." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-09-01T12:00:00Z"
+  sources:
+    - { url: "https://example.org/mea/band/audition-information", kind: web_page }

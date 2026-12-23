@@ -1,0 +1,33 @@
+schema_version: "0.1.0"
+fixture: true
+ensemble_type: orchestra
+level: high_school
+ensemble:
+  name: Example All-State Orchestra
+authority: example-mea
+pathway:
+  entry: direct
+  stages:
+    - { id: state-audition, level: state, name: Example All-State Orchestra Audition, role: audition }
+    - { id: seating, level: state, name: Example Seating Audition, role: seating }
+eligibility:
+  grades: [9, 10, 11, 12]
+submission:
+  formats: [live_in_person]
+  deadline: "2026-10-01"
+  deadline_kind: postmark
+  deadline_status: announced
+  late_deadline: "2026-10-08"
+  key_dates:
+    - { kind: materials_released, date: "2026-09-07" }
+    - { kind: audition_day, date: "2026-11-14", location: Example High School }
+  submitted_by: director
+  fee: { amount: 25, currency: USD, per: student, late_amount: 35 }
+revision: 1
+changelog:
+  - { revision: 1, date: "2026-09-07", kind: initial, summary: "Initial entry." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-09-07T12:00:00Z"
+  sources:
+    - { url: "https://example.org/mea/orchestra/auditions", kind: web_page }

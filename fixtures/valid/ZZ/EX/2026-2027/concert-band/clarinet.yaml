@@ -1,0 +1,55 @@
+schema_version: "0.1.0"
+id: ZZ/EX/2026-2027/concert-band/clarinet
+fixture: true
+status: published
+requirements_status: complete
+revision: 2
+candidate:
+  label: "B-flat Clarinet"
+  instruments: [clarinet-bb]
+requirements:
+  - id: major-scales
+    type: scales
+    title: "Major scales"
+    pitch_reference: written
+    items:
+      - { scale: major, tonics: [C, Bb, Eb, D, A], octaves: 2 }
+      - { scale: major, tonics: [F, G], octaves: 3 }
+    tempo: { beat_unit: quarter, bpm: 120, strictness: minimum }
+    rhythm_pattern: "quarter on the tonic, eighths between"
+    memorized: true
+    perform: { mode: choose_n, unit: tonic, count: 2, chosen_by: judge, revealed: in_room }
+    weight_percent: 20
+  - id: chromatic-scale
+    type: scales
+    title: "Chromatic scale"
+    pitch_reference: written
+    items:
+      - { scale: chromatic, range: { low: E3, high: G6 }, rhythm_pattern: "sixteenths" }
+    tempo: { beat_unit: quarter, bpm: 80, strictness: minimum }
+    memorized: true
+    perform: { mode: all }
+    weight_percent: 10
+  - id: etude-1
+    type: etude
+    title: "Technical etude"
+    work: { title: "EXAMPLE Etude Book for Clarinet", composer: "Example, A.", publisher: "Example Press" }
+    locator: { number: "12", pages: "14" }
+    cuts_status: published
+    cuts:
+      - { from: { measure: 1 }, to: { measure: 32, beat: 1 } }
+    tempo: { beat_unit: dotted_quarter, bpm_min: 60, bpm_max: 72, strictness: range }
+    weight_percent: 40
+  - id: sight-reading
+    type: sight_reading
+    title: "Sight-reading"
+    study_seconds: 30
+    weight_percent: 30
+changelog:
+  - { revision: 2, date: "2026-09-15", kind: authority_errata, summary: "Etude 1 cut shortened to measure 32.", requirement_ids: [etude-1] }
+  - { revision: 1, date: "2026-08-01", kind: initial, summary: "Initial entry." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-09-15T14:00:00Z"
+  sources:
+    - { url: "https://example.org/allstate/clarinet.pdf", kind: pdf, document_version: "Rev. Sept 15" }

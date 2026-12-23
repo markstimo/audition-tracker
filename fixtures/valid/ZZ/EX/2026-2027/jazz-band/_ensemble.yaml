@@ -1,0 +1,43 @@
+schema_version: "0.1.0"
+fixture: true
+ensemble_type: jazz-band
+level: high_school
+ensemble:
+  name: Example All-State Jazz Ensemble
+authority: example-mea
+pathway:
+  entry: direct
+  stages: []
+eligibility:
+  grades: [10, 11, 12]
+  notes: "Students selected for jazz may not also accept a concert band seat."
+submission:
+  formats: [recorded_video]
+  deadline: "2027-01-05T12:00:00-05:00"
+  deadline_kind: upload
+  deadline_status: announced
+  key_dates:
+    - { kind: window_opens, date: "2026-11-09" }
+    - { kind: window_closes, date: "2027-01-05T12:00:00-05:00" }
+  portal_name: Example Audition Portal
+  portal_url: https://example.org/mea/jazz/portal
+  submitted_by: director
+  fee: { amount: 20, currency: USD, per: instrument }
+  recording:
+    takes: single_unedited
+    editing_allowed: false
+    anonymized: true
+    file_types: [mp4, mov]
+    camera_notes: "Hands, face and instrument visible; no school-identifying clothing."
+  backing_track:
+    policy: prohibited
+    notes: "Unless a requirement says otherwise."
+  click_track: { policy: prohibited }
+revision: 1
+changelog:
+  - { revision: 1, date: "2026-10-01", kind: initial, summary: "Initial entry." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-10-01T12:00:00Z"
+  sources:
+    - { url: "https://example.org/mea/jazz/instructions.pdf", kind: pdf, document_version: "Oct 2026" }

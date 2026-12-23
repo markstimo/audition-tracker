@@ -1,0 +1,63 @@
+# The ensemble prohibits backing tracks by default; the etude and the
+# improvisation inside it override that and require one.
+schema_version: "0.1.0"
+id: ZZ/EX/2026-2027/jazz-band/saxophone-tenor
+fixture: true
+status: published
+requirements_status: complete
+revision: 1
+candidate:
+  label: Tenor Saxophone
+  instruments: [saxophone-tenor]
+rotation:
+  scheme: example-jazz-ab
+  position: A
+  label: Rotation A
+requirements:
+  - id: major-scales
+    type: scales
+    title: "Major scales"
+    pitch_reference: written
+    items:
+      - { scale: major, tonics: [Bb, F, Eb], octaves: 2 }
+    tempo: { beat_unit: quarter, bpm: 120, strictness: exact }
+    performed_with: alone
+  - id: chromatic-scale
+    type: scales
+    title: "Full-range chromatic scale"
+    pitch_reference: written
+    items:
+      - { scale: chromatic, range: { low: Bb3, high: F6 } }
+    tempo: { beat_unit: quarter, bpm: 120, strictness: exact }
+    articulation: "slur up, tongue down"
+    performed_with: alone
+  - id: etude-1
+    type: etude
+    title: "Swing etude"
+    work: { title: "EXAMPLE Jazz Etude in Swing", composer: "Example, F." }
+    cuts_status: published
+    cuts:
+      - { from: { measure: 1 }, to: { measure: 56 } }
+    tempo: { beat_unit: quarter, bpm: 160, strictness: exact }
+    performed_with: backing_track
+    backing_track: { policy: required, source: "Example Play-Along, track 3" }
+  - id: improvisation
+    type: improvisation
+    title: "Improvised solo"
+    form: "12-bar blues in B-flat, measures 33 to 56 of the etude"
+    choruses: 2
+    within: etude-1
+    performed_with: backing_track
+    backing_track: { policy: required, source: "Example Play-Along, track 3" }
+  - id: sight-reading
+    type: sight_reading
+    title: "Sight-reading"
+    length_measures: 16
+    meters: ["4/4"]
+changelog:
+  - { revision: 1, date: "2026-10-01", kind: initial, summary: "Initial entry." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-10-01T12:00:00Z"
+  sources:
+    - { url: "https://example.org/mea/jazz/tenor-saxophone.pdf", kind: pdf, document_version: "Rotation A" }

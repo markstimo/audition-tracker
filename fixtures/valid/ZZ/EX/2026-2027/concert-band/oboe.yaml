@@ -1,0 +1,62 @@
+# Oboists audition through the band audition and may be placed in the
+# orchestra, so this candidate overrides the ensemble's empty feeds list.
+schema_version: "0.1.0"
+id: ZZ/EX/2026-2027/concert-band/oboe
+fixture: true
+status: published
+requirements_status: complete
+revision: 1
+candidate:
+  label: Oboe
+  instruments: [oboe]
+feeds: [orchestra]
+requirements:
+  - id: major-scales
+    type: scales
+    title: "Major scales"
+    pitch_reference: written
+    items:
+      - { scale: major, tonics: [C, F, Bb, Eb, Ab, G, D, A, E], octaves: 2 }
+    tempo: { beat_unit: quarter, bpm: 100, strictness: minimum }
+    articulation: "slur up, tongue down"
+    memorized: true
+    perform: { mode: choose_n, unit: tonic, count: 3, chosen_by: judge, revealed: in_room }
+    weight_percent: 15
+  - id: chromatic-scale
+    type: scales
+    title: "Chromatic scale"
+    pitch_reference: written
+    items:
+      - { scale: chromatic, range: { low: Bb3, high: F6 } }
+    tempo: { beat_unit: quarter, bpm: 100, strictness: minimum }
+    weight_percent: 10
+  - id: etude-1
+    type: etude
+    title: "Lyrical etude"
+    work: { title: "EXAMPLE Melodic Studies for Oboe", composer: "Example, B." }
+    locator: { number: "8", pages: "11-12" }
+    cuts_status: published
+    cuts:
+      - { from: { measure: 1 }, to: { measure: 24 } }
+      - { label: "second section", from: { measure: 41, pickup: true }, to: { descriptor: "the first fermata" } }
+    tempo: { marking: Andante, beat_unit: eighth, bpm: 72, strictness: suggested }
+    weight_percent: 35
+  - id: solo
+    type: solo
+    title: "Solo"
+    mode: from_list
+    list: { name: "Example Graded Solo List, Class A or B", url: "https://example.org/mea/solo-list" }
+    accompaniment: { policy: permitted }
+    weight_percent: 20
+  - id: sight-reading
+    type: sight_reading
+    title: "Sight-reading"
+    study_seconds: 30
+    weight_percent: 20
+changelog:
+  - { revision: 1, date: "2026-08-15", kind: initial, summary: "Initial entry." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-08-15T12:00:00Z"
+  sources:
+    - { url: "https://example.org/allstate/oboe.pdf", kind: pdf }

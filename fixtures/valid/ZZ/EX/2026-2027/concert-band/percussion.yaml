@@ -1,0 +1,93 @@
+# One candidate playing three instruments, with a student choice between
+# timpani options. One option bundles two requirements.
+schema_version: "0.1.0"
+id: ZZ/EX/2026-2027/concert-band/percussion
+fixture: true
+status: published
+requirements_status: complete
+revision: 1
+candidate:
+  label: Percussion
+  instruments: [snare-drum, marimba, timpani]
+requirements:
+  - id: rudiments
+    type: rudiments
+    title: "Rudiments"
+    applies_to: [snare-drum]
+    items:
+      - { name: Single Stroke Roll, pas_number: 1 }
+      - { name: Double Stroke Open Roll, pas_number: 6 }
+      - { name: Single Paradiddle, pas_number: 16 }
+      - { name: Flam Accent, pas_number: 21 }
+    style: "open, closed, open"
+    weight_percent: 10
+  - id: snare-etude
+    type: etude
+    title: "Snare drum etude"
+    applies_to: [snare-drum]
+    work: { title: "EXAMPLE Concert Snare Studies", composer: "Example, C." }
+    locator: { number: "5" }
+    cuts_status: entire
+    tempo: { beat_unit: quarter, bpm: 108 }
+    weight_percent: 20
+  - id: mallet-scales
+    type: scales
+    title: "Mallet scales"
+    applies_to: [marimba]
+    pitch_reference: written
+    items:
+      - { scale: major, tonics: [C, G, D, A, E, F, Bb, Eb, Ab], octaves: 2 }
+    tempo: { beat_unit: quarter, bpm: 96, strictness: minimum }
+    perform: { mode: choose_n, unit: tonic, count: 2, chosen_by: judge, revealed: in_room }
+    weight_percent: 10
+  - id: mallet-etude
+    type: etude
+    title: "Mallet etude"
+    applies_to: [marimba]
+    work: { title: "EXAMPLE Two-Mallet Studies", composer: "Example, D." }
+    locator: { number: "17" }
+    cuts_status: announced_later
+    weight_percent: 20
+  - id: timpani-1
+    type: etude
+    title: "Timpani etude, option 1"
+    applies_to: [timpani]
+    work: { title: "EXAMPLE Timpani Method", composer: "Example, E." }
+    locator: { number: "9" }
+    cuts_status: entire
+  - id: timpani-2
+    type: etude
+    title: "Timpani etude, option 2, first part"
+    applies_to: [timpani]
+    work: { title: "EXAMPLE Timpani Method", composer: "Example, E." }
+    locator: { number: "14" }
+    cuts_status: entire
+  - id: timpani-3
+    type: etude
+    title: "Timpani etude, option 2, second part"
+    applies_to: [timpani]
+    work: { title: "EXAMPLE Timpani Method", composer: "Example, E." }
+    locator: { number: "15" }
+    cuts_status: entire
+  - id: sight-reading
+    type: sight_reading
+    title: "Mallet sight-reading"
+    applies_to: [marimba]
+    study_seconds: 30
+    weight_percent: 15
+selection_groups:
+  - id: timpani-choice
+    choose: 1
+    chosen_by: student
+    weight_percent: 25
+    options: [[timpani-1], [timpani-2, timpani-3]]
+equipment:
+  provided: ["Four timpani", "4.3-octave marimba", "Concert snare drum"]
+  bring: ["Sticks and mallets"]
+changelog:
+  - { revision: 1, date: "2026-08-15", kind: initial, summary: "Initial entry." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-08-15T12:00:00Z"
+  sources:
+    - { url: "https://example.org/allstate/percussion.pdf", kind: pdf }

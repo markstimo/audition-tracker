@@ -1,0 +1,56 @@
+# Violin II is a recorded pre-screen, so it replaces the ensemble's
+# submission block entirely.
+schema_version: "0.1.0"
+id: ZZ/EX/2026-2027/orchestra/violin-2
+fixture: true
+status: published
+requirements_status: complete
+revision: 1
+candidate:
+  label: Violin II
+  instruments: [violin]
+  part: violin-2
+submission:
+  formats: [recorded_audio]
+  deadline: "2026-10-01T23:59:00-04:00"
+  deadline_kind: upload
+  deadline_status: announced
+  key_dates:
+    - { kind: window_opens, date: "2026-09-07" }
+    - { kind: results_posted, date: "2026-10-20" }
+  portal_name: Example Audition Portal
+  portal_url: https://example.org/mea/orchestra/portal
+  submitted_by: student
+  fee: { amount: 25, currency: USD, per: student }
+  recording:
+    takes: per_item
+    editing_allowed: false
+    anonymized: true
+    file_types: [mp3, wav, m4a]
+  accompaniment: { policy: prohibited }
+requirements:
+  - id: scales
+    type: scales
+    title: "Two-octave scales"
+    pitch_reference: written
+    items:
+      - { scale: major, tonics: [D, Eb, F], octaves: 2 }
+    tempo: { beat_unit: quarter, bpm: 72, strictness: minimum }
+    weight_percent: 40
+  - id: excerpt-1
+    type: ensemble_excerpt
+    title: "Orchestral excerpt"
+    literature: orchestral
+    work: { title: "EXAMPLE Serenade for Strings", composer: "Example, J." }
+    part: Violin II
+    cuts_status: published
+    cuts:
+      - { from: { measure: 9 }, to: { measure: 40 } }
+    weight_percent: 60
+changelog:
+  - { revision: 1, date: "2026-09-07", kind: initial, summary: "Initial entry." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-09-07T12:00:00Z"
+  sources:
+    - { url: "https://example.org/mea/orchestra/violin-2.pdf", kind: pdf }

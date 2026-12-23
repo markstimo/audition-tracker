@@ -1,0 +1,30 @@
+# Synthetic region for tests. Nothing under fixtures/ describes a real audition.
+schema_version: "0.1.0"
+fixture: true
+country: ZZ
+region: EX
+name: Example Region
+timezone: America/New_York
+authorities:
+  - id: example-mea
+    name: Example Music Educators Association
+    url: https://example.org/mea
+  - id: example-cda
+    name: Example Choral Directors Association
+    url: https://example.org/cda
+allowed_source_prefixes:
+  - https://example.org/
+rotations:
+  - scheme: example-jazz-ab
+    label: Example jazz rotation
+    positions: [A, B]
+    anchor: { cycle: "2026-2027", position: A }
+  - scheme: example-choir-4yr
+    label: Example choir rotation
+    positions: ["1", "2", "3", "4"]
+    anchor: { cycle: "2026-2027", position: "1" }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-08-01T12:00:00Z"
+  sources:
+    - { url: "https://example.org/mea/all-state", kind: web_page }

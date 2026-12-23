@@ -1,0 +1,31 @@
+schema_version: "0.1.0"
+fixture: true
+ensemble_type: choir
+level: high_school
+ensemble:
+  name: Example All-State Choir
+authority: example-cda
+pathway:
+  entry: qualifying_stage
+  stages:
+    - { id: district, level: district, name: Example District Chorus, role: prerequisite }
+    - { id: state-audition, level: state, name: Example All-State Choir Audition, role: audition }
+eligibility:
+  grades: [10, 11, 12]
+submission:
+  formats: [varies_by_district]
+  deadline: null
+  deadline_status: varies_by_district
+  key_dates:
+    - { kind: event, date: "2027-04-22", label: All-State Choir concert }
+  accompaniment:
+    policy: prohibited
+    notes: "Auditions are unaccompanied."
+revision: 1
+changelog:
+  - { revision: 1, date: "2026-09-07", kind: initial, summary: "Initial entry." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-09-07T12:00:00Z"
+  sources:
+    - { url: "https://example.org/cda/all-state", kind: web_page }

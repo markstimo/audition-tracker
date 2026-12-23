@@ -1,0 +1,17 @@
+schema_version: "0.1.0"
+id: ZZ/EX/2026-2027/wind-ensemble/flute
+fixture: true
+status: published
+requirements_status: not_announced
+revision: 1
+candidate:
+  label: Flute
+  instruments: [flute]
+requirements: []
+changelog:
+  - { revision: 1, date: "2026-11-01", kind: initial, summary: "Placeholder until requirements are posted." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-11-01T12:00:00Z"
+  sources:
+    - { url: "https://example.org/mea/wind-ensemble", kind: web_page }

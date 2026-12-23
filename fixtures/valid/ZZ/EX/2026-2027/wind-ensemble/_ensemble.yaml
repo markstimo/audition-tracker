@@ -1,0 +1,24 @@
+# A second ensemble of the same type, to prove ensemble_id is independent of
+# ensemble_type. Requirements have not been published yet.
+schema_version: "0.1.0"
+fixture: true
+ensemble_type: concert-band
+level: high_school
+ensemble:
+  name: Example All-State Wind Ensemble
+authority: example-mea
+pathway:
+  entry: direct
+  stages: []
+submission:
+  formats: [not_announced]
+  deadline: null
+  deadline_status: not_announced
+revision: 1
+changelog:
+  - { revision: 1, date: "2026-11-01", kind: initial, summary: "Ensemble announced; requirements not yet posted." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-11-01T12:00:00Z"
+  sources:
+    - { url: "https://example.org/mea/wind-ensemble", kind: web_page }

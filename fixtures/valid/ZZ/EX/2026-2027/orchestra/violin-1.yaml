@@ -1,0 +1,52 @@
+# Violin I and Violin II share an instrument but audition separately.
+# The seating excerpt is prepared only by students who are accepted.
+schema_version: "0.1.0"
+id: ZZ/EX/2026-2027/orchestra/violin-1
+fixture: true
+status: published
+requirements_status: complete
+revision: 1
+candidate:
+  label: Violin I
+  instruments: [violin]
+  part: violin-1
+requirements:
+  - id: scales
+    type: scales
+    title: "Three-octave scales"
+    pitch_reference: written
+    items:
+      - { scale: major, tonics: [G, A, Bb, C, D], octaves: 3 }
+      - { scale: melodic_minor, tonics: [G, A, Bb, C, D], octaves: 3 }
+    tempo: { beat_unit: quarter, bpm: 72, strictness: minimum }
+    perform: { mode: choose_n, option_sets: [[G], [A], [Bb], [C], [D]], chosen_by: draw, revealed: in_room }
+    weight_percent: 30
+  - id: excerpt-1
+    type: ensemble_excerpt
+    title: "Orchestral excerpt"
+    literature: orchestral
+    work: { title: "EXAMPLE Symphony No. 1", composer: "Example, G." }
+    part: Violin I
+    locator: { movement: "I. Allegro" }
+    cuts_status: published
+    cuts:
+      - { from: { measure: 1 }, to: { measure: 24 } }
+    tempo: { beat_unit: half, bpm: 92 }
+    weight_percent: 70
+  - id: seating-excerpt
+    type: ensemble_excerpt
+    title: "Seating excerpt"
+    stage: seating
+    literature: orchestral
+    work: { title: "EXAMPLE Concert Overture", composer: "Example, H." }
+    part: Violin I
+    cuts_status: published
+    cuts:
+      - { from: { rehearsal: A }, to: { rehearsal: C } }
+changelog:
+  - { revision: 1, date: "2026-09-07", kind: initial, summary: "Initial entry." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-09-07T12:00:00Z"
+  sources:
+    - { url: "https://example.org/mea/orchestra/violin-1.pdf", kind: pdf }
