@@ -1,0 +1,41 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run lint:schema
+      - run: npm test
+      - name: Fetch base branch
+        if: github.event_name == 'pull_request'
+        run: git fetch origin "${{ github.base_ref }}"
+      - name: Validate data
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            npm run validate -- --format=github --changed-since="origin/${{ github.base_ref }}"
+          else
+            npm run validate -- --format=github
+          fi
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+      - name: Display diff
+        if: github.event_name == 'pull_request'
+        run: node scripts/display-diff.mjs --changed-since="origin/${{ github.base_ref }}" >> "$GITHUB_STEP_SUMMARY"

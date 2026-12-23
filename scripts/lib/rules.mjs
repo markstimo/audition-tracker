@@ -73,12 +73,19 @@ async function prefixesFromBase(ref, file) {
   return data?.allowed_source_prefixes ?? [];
 }
 
+function verifiersFromBase(ref) {
+  const text = showFile(ref, "vocab/verifiers.yaml");
+  if (!text) return [];
+  return parse(text)?.verifiers ?? [];
+}
+
 export async function validateTarget(target, options = {}) {
   const now = options.now ?? new Date();
   const { root, abs: scopeAbs } = await locateDataRoot(target);
   const { files, issues: loadIssues } = await loadDataRoot(root);
   const vocab = options.vocab ?? (await loadVocab());
   if (options.verifiers) vocab.verifiers = options.verifiers;
+  else if (options.changedSince) vocab.verifiers = verifiersFromBase(options.changedSince);
   const closed = await closedValidators();
   const open = await openValidator();
   const issues = loadIssues.map((issue) => ({ level: "error", ...issue }));

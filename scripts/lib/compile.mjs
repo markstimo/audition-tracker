@@ -250,5 +250,15 @@ export async function writeBuild(outDir, compiled) {
     written[`schemas/api/v1/${name}.schema.json`] = await readFile(to, "utf8");
   }
 
+  const headers = [
+    "/*",
+    "  Access-Control-Allow-Origin: *",
+    "  Access-Control-Allow-Methods: GET, HEAD, OPTIONS",
+    "  Access-Control-Allow-Headers: *",
+    "",
+  ].join("\n");
+  await writeFile(join(outDir, "_headers"), headers);
+  written._headers = headers;
+
   return written;
 }
