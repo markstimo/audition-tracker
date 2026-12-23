@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Source documents are never committed; see the copyright rules in the plan.
+*.pdf
