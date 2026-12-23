@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ensemble file (_ensemble.yaml)",
+  "description": "Defaults shared by every candidate file in the same directory. A candidate may replace submission or feeds entirely.",
+  "type": "object",
+  "required": [
+    "schema_version", "ensemble_type", "level", "ensemble", "authority",
+    "pathway", "submission", "revision", "changelog", "provenance"
+  ],
+  "properties": {
+    "schema_version": { "$ref": "defs.schema.json#/$defs/schemaVersion" },
+    "fixture": { "type": "boolean" },
+    "ensemble_type": { "$ref": "defs.schema.json#/$defs/ensembleType" },
+    "level": { "$ref": "defs.schema.json#/$defs/level" },
+    "ensemble": { "$ref": "defs.schema.json#/$defs/ensemble" },
+    "feeds": { "$ref": "defs.schema.json#/$defs/feeds" },
+    "authority": { "$ref": "defs.schema.json#/$defs/slug", "description": "An authority id from _region.yaml." },
+    "pathway": { "$ref": "defs.schema.json#/$defs/pathway" },
+    "eligibility": { "$ref": "defs.schema.json#/$defs/eligibility" },
+    "submission": { "$ref": "defs.schema.json#/$defs/submission" },
+    "revision": { "type": "integer", "minimum": 1 },
+    "changelog": { "$ref": "defs.schema.json#/$defs/changelog" },
+    "provenance": { "$ref": "defs.schema.json#/$defs/sourceProvenance" }
+  },
+  "patternProperties": { "^x-": true },
+  "unevaluatedProperties": false
+}

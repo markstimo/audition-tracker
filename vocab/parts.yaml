@@ -1,0 +1,7 @@
+# Parts that are auditioned separately on the same instrument.
+# A candidate file sets candidate.part when an authority lists the part as
+# its own audition (for example Violin I and Violin II).
+parts:
+  - { id: violin-1, name: Violin I, instruments: [violin] }
+  - { id: violin-2, name: Violin II, instruments: [violin] }
+  - { id: lead, name: Lead, instruments: [trumpet-bb, saxophone-alto] }

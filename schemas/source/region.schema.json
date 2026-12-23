@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Region file (_region.yaml)",
+  "type": "object",
+  "required": [
+    "schema_version", "country", "region", "name", "timezone",
+    "authorities", "allowed_source_prefixes", "provenance"
+  ],
+  "properties": {
+    "schema_version": { "$ref": "defs.schema.json#/$defs/schemaVersion" },
+    "fixture": { "type": "boolean" },
+    "country": { "$ref": "defs.schema.json#/$defs/countryCode" },
+    "region": { "$ref": "defs.schema.json#/$defs/regionCode" },
+    "name": { "$ref": "defs.schema.json#/$defs/plainText" },
+    "timezone": { "$ref": "defs.schema.json#/$defs/timezone" },
+    "authorities": { "type": "array", "minItems": 1, "items": { "$ref": "defs.schema.json#/$defs/authority" } },
+    "allowed_source_prefixes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "defs.schema.json#/$defs/httpsUrl" }
+    },
+    "rotations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["scheme", "positions", "anchor"],
+        "properties": {
+          "scheme": { "$ref": "defs.schema.json#/$defs/slug" },
+          "label": { "$ref": "defs.schema.json#/$defs/plainText" },
+          "positions": {
+            "type": "array",
+            "minItems": 2,
+            "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1, "maxLength": 20 }
+          },
+          "anchor": {
+            "type": "object",
+            "required": ["cycle", "position"],
+            "properties": {
+              "cycle": { "$ref": "defs.schema.json#/$defs/cycle" },
+              "position": { "type": "string", "minLength": 1, "maxLength": 20 }
+            },
+            "unevaluatedProperties": false
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    },
+    "provenance": { "$ref": "defs.schema.json#/$defs/sourceProvenance" }
+  },
+  "patternProperties": { "^x-": true },
+  "unevaluatedProperties": false
+}

@@ -1,0 +1,10 @@
+# Regions that may appear under data/, with the default timezone for dates.
+# Kentucky spans two zones; a packet may override the timezone.
+# ZZ/EX is reserved for synthetic fixtures and is rejected under data/.
+regions:
+  - { code: US/KY, name: Kentucky, timezone: America/New_York }
+  - { code: US/OH, name: Ohio, timezone: America/New_York }
+  - { code: US/PA, name: Pennsylvania, timezone: America/New_York }
+  - { code: US/VA, name: Virginia, timezone: America/New_York }
+  - { code: US/WV, name: West Virginia, timezone: America/New_York }
+  - { code: ZZ/EX, name: Example Region, timezone: America/New_York, reserved: true }

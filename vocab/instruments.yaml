@@ -1,0 +1,61 @@
+# Instrument ids used by candidate files.
+#
+# sounds_semitones: concert pitch = written pitch + this many semitones
+#   (B-flat clarinet is -2: written C sounds B-flat a whole step lower).
+# written_range: broad, plausible bounds for the W803 range warning, which
+#   catches octave typos and extraction errors. It is not an audition
+#   requirement and does not limit what an authority may ask for.
+#   Unpitched percussion has no range.
+instruments:
+  # Woodwinds
+  - { id: piccolo, name: Piccolo, family: woodwind, sounds_semitones: 12, written_range: { low: D4, high: C7 } }
+  - { id: flute, name: Flute, family: woodwind, sounds_semitones: 0, written_range: { low: B3, high: D7 } }
+  - { id: alto-flute, name: Alto Flute, family: woodwind, sounds_semitones: -5, written_range: { low: C4, high: C7 } }
+  - { id: oboe, name: Oboe, family: woodwind, sounds_semitones: 0, written_range: { low: Bb3, high: A6 } }
+  - { id: english-horn, name: English Horn, family: woodwind, sounds_semitones: -7, written_range: { low: B3, high: G6 } }
+  - { id: bassoon, name: Bassoon, family: woodwind, sounds_semitones: 0, written_range: { low: Bb1, high: E5 } }
+  - { id: contrabassoon, name: Contrabassoon, family: woodwind, sounds_semitones: -12, written_range: { low: Bb1, high: G4 } }
+  - { id: clarinet-eb, name: E-flat Clarinet, family: woodwind, sounds_semitones: 3, written_range: { low: E3, high: A6 } }
+  - { id: clarinet-bb, name: B-flat Clarinet, family: woodwind, sounds_semitones: -2, written_range: { low: E3, high: C7 } }
+  - { id: clarinet-alto, name: Alto Clarinet, family: woodwind, sounds_semitones: -9, written_range: { low: Eb3, high: C6 } }
+  - { id: clarinet-bass, name: Bass Clarinet, family: woodwind, sounds_semitones: -14, written_range: { low: C3, high: G6 } }
+  - { id: clarinet-contra-alto, name: Contra-alto Clarinet, family: woodwind, sounds_semitones: -21, written_range: { low: C3, high: E6 } }
+  - { id: clarinet-contrabass, name: Contrabass Clarinet, family: woodwind, sounds_semitones: -26, written_range: { low: C3, high: E6 } }
+  - { id: saxophone-soprano, name: Soprano Saxophone, family: woodwind, sounds_semitones: -2, written_range: { low: Bb3, high: C7 } }
+  - { id: saxophone-alto, name: Alto Saxophone, family: woodwind, sounds_semitones: -9, written_range: { low: Bb3, high: C7 } }
+  - { id: saxophone-tenor, name: Tenor Saxophone, family: woodwind, sounds_semitones: -14, written_range: { low: Bb3, high: C7 } }
+  - { id: saxophone-baritone, name: Baritone Saxophone, family: woodwind, sounds_semitones: -21, written_range: { low: A3, high: C7 } }
+
+  # Brass
+  - { id: trumpet-bb, name: B-flat Trumpet, family: brass, sounds_semitones: -2, written_range: { low: F#3, high: G6 } }
+  - { id: cornet, name: Cornet, family: brass, sounds_semitones: -2, written_range: { low: F#3, high: D6 } }
+  - { id: horn-f, name: Horn in F, family: brass, sounds_semitones: -7, written_range: { low: F#2, high: C6 } }
+  - { id: trombone, name: Trombone, family: brass, sounds_semitones: 0, written_range: { low: E2, high: Bb5 } }
+  - { id: trombone-bass, name: Bass Trombone, family: brass, sounds_semitones: 0, written_range: { low: Bb1, high: C5 } }
+  - { id: euphonium-bc, name: Euphonium (bass clef), family: brass, sounds_semitones: 0, written_range: { low: E2, high: F5 } }
+  - { id: euphonium-tc, name: Euphonium (treble clef), family: brass, sounds_semitones: -14, written_range: { low: F#3, high: G6 } }
+  - { id: tuba, name: Tuba, family: brass, sounds_semitones: 0, written_range: { low: C1, high: G4 } }
+
+  # Percussion
+  - { id: snare-drum, name: Snare Drum, family: percussion, sounds_semitones: 0 }
+  - { id: bass-drum, name: Bass Drum, family: percussion, sounds_semitones: 0 }
+  - { id: cymbals, name: Crash Cymbals, family: percussion, sounds_semitones: 0 }
+  - { id: auxiliary-percussion, name: Auxiliary Percussion, family: percussion, sounds_semitones: 0 }
+  - { id: timpani, name: Timpani, family: percussion, sounds_semitones: 0, written_range: { low: C2, high: C4 } }
+  - { id: marimba, name: Marimba, family: percussion, sounds_semitones: 0, written_range: { low: A1, high: C7 } }
+  - { id: xylophone, name: Xylophone, family: percussion, sounds_semitones: 12, written_range: { low: F3, high: C7 } }
+  - { id: vibraphone, name: Vibraphone, family: percussion, sounds_semitones: 0, written_range: { low: F3, high: F6 } }
+  - { id: glockenspiel, name: Glockenspiel, family: percussion, sounds_semitones: 24, written_range: { low: F3, high: C6 } }
+  - { id: drum-set, name: Drum Set, family: rhythm, sounds_semitones: 0 }
+
+  # Strings
+  - { id: violin, name: Violin, family: strings, sounds_semitones: 0, written_range: { low: G3, high: E7 } }
+  - { id: viola, name: Viola, family: strings, sounds_semitones: 0, written_range: { low: C3, high: A6 } }
+  - { id: cello, name: Cello, family: strings, sounds_semitones: 0, written_range: { low: C2, high: A5 } }
+  - { id: double-bass, name: Double Bass, family: strings, sounds_semitones: -12, written_range: { low: C2, high: G5 } }
+  - { id: harp, name: Harp, family: strings, sounds_semitones: 0, written_range: { low: C1, high: G7 } }
+
+  # Keyboard and rhythm section
+  - { id: piano, name: Piano, family: keyboard, sounds_semitones: 0, written_range: { low: A0, high: C8 } }
+  - { id: guitar, name: Guitar, family: rhythm, sounds_semitones: -12, written_range: { low: E3, high: E6 } }
+  - { id: bass-guitar, name: Bass Guitar, family: rhythm, sounds_semitones: -12, written_range: { low: B1, high: G5 } }

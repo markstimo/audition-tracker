@@ -1,0 +1,16 @@
+# Voice part ids used by choir candidate files. Vocal pitches in packets are
+# always sounding pitch.
+voice_parts:
+  - { id: soprano, name: Soprano, section: soprano }
+  - { id: soprano-1, name: Soprano I, section: soprano }
+  - { id: soprano-2, name: Soprano II, section: soprano }
+  - { id: alto, name: Alto, section: alto }
+  - { id: alto-1, name: Alto I, section: alto }
+  - { id: alto-2, name: Alto II, section: alto }
+  - { id: tenor, name: Tenor, section: tenor }
+  - { id: tenor-1, name: Tenor I, section: tenor }
+  - { id: tenor-2, name: Tenor II, section: tenor }
+  - { id: baritone, name: Baritone, section: bass }
+  - { id: bass, name: Bass, section: bass }
+  - { id: bass-1, name: Bass I, section: bass }
+  - { id: bass-2, name: Bass II, section: bass }

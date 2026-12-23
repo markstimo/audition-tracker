@@ -1,0 +1,591 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shared definitions",
+  "description": "Closed authoring definitions shared by the source and resolved packet schemas. Every format keyword is paired with a pattern because Draft 2020-12 treats format as an annotation by default.",
+  "$defs": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64 },
+    "countryCode": { "type": "string", "pattern": "^[A-Z]{2}$" },
+    "regionCode": { "type": "string", "pattern": "^[A-Z0-9]{1,3}$" },
+    "regionRef": { "type": "string", "pattern": "^[A-Z]{2}/[A-Z0-9]{1,3}$" },
+    "cycle": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{4}$" },
+    "schemaVersion": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "packetId": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}/[A-Z0-9]{1,3}/[0-9]{4}-[0-9]{4}/[a-z0-9]+(-[a-z0-9]+)*/[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "date": { "type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "dateTime": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "dateOrDateTime": { "anyOf": [{ "$ref": "#/$defs/date" }, { "$ref": "#/$defs/dateTime" }] },
+    "httpsUrl": { "type": "string", "format": "uri", "pattern": "^https://[^\\s/?#]+[^\\s]*$", "maxLength": 2048 },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "timezone": { "type": "string", "pattern": "^[A-Za-z_]+(/[A-Za-z0-9_+-]+)*$", "maxLength": 64 },
+    "pitch": { "type": "string", "pattern": "^[A-G](bb|b|#|x)?(-1|[0-9])$" },
+    "pitchClass": { "type": "string", "pattern": "^[A-G](bb|b|#|x)?$" },
+    "key": { "type": "string", "pattern": "^[A-G](b|#)?( (major|minor))?$" },
+    "meter": { "type": "string", "pattern": "^[0-9]{1,2}/(1|2|4|8|16|32)$" },
+    "plainText": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "notes": { "type": "string", "minLength": 1, "maxLength": 500 },
+    "weightPercent": { "type": "number", "minimum": 0, "maximum": 100 },
+
+    "ensembleType": { "enum": ["concert-band", "jazz-band", "orchestra", "choir", "other"] },
+    "level": { "enum": ["high_school", "middle_school"] },
+    "verificationStatus": { "enum": ["unverified", "llm_extracted", "human_verified"] },
+    "packetStatus": { "enum": ["projected", "published", "withdrawn"] },
+    "requirementsStatus": { "enum": ["complete", "partial", "not_announced"] },
+    "pitchReference": { "enum": ["written", "concert"] },
+    "cutsStatus": { "enum": ["entire", "published", "announced_later", "judge_selected"] },
+    "chosenBy": { "enum": ["judge", "student", "director", "draw"] },
+    "policyValue": { "enum": ["required", "permitted", "prohibited", "not_applicable", "unspecified"] },
+    "performedWith": { "enum": ["alone", "accompanist", "backing_track", "quartet", "school_ensemble"] },
+    "requirementType": {
+      "enum": [
+        "scales", "rudiments", "etude", "solo", "ensemble_excerpt", "vocal_excerpt",
+        "vocal_range", "sight_reading", "improvisation", "style_demonstration", "other"
+      ]
+    },
+
+    "work": {
+      "type": "object",
+      "required": ["title"],
+      "properties": {
+        "title": { "$ref": "#/$defs/plainText" },
+        "composer": { "$ref": "#/$defs/plainText" },
+        "editor": { "$ref": "#/$defs/plainText" },
+        "publisher": { "$ref": "#/$defs/plainText" },
+        "edition": { "$ref": "#/$defs/plainText" },
+        "catalog_number": { "$ref": "#/$defs/plainText" },
+        "isbn": { "type": "string", "pattern": "^(97[89])?[0-9]{9}[0-9X]$" }
+      },
+      "unevaluatedProperties": false
+    },
+    "locator": {
+      "type": "object",
+      "minProperties": 1,
+      "properties": {
+        "number": { "$ref": "#/$defs/plainText" },
+        "pages": { "$ref": "#/$defs/plainText" },
+        "movement": { "$ref": "#/$defs/plainText" },
+        "section_title": { "$ref": "#/$defs/plainText" }
+      },
+      "unevaluatedProperties": false
+    },
+    "cutPoint": {
+      "type": "object",
+      "properties": {
+        "measure": { "type": "integer", "minimum": 0 },
+        "beat": { "type": "number", "exclusiveMinimum": 0 },
+        "pickup": { "type": "boolean" },
+        "rehearsal": { "type": "string", "minLength": 1, "maxLength": 20 },
+        "descriptor": { "$ref": "#/$defs/plainText" }
+      },
+      "anyOf": [{ "required": ["measure"] }, { "required": ["rehearsal"] }, { "required": ["descriptor"] }],
+      "unevaluatedProperties": false
+    },
+    "cut": {
+      "type": "object",
+      "required": ["from", "to"],
+      "properties": {
+        "from": { "$ref": "#/$defs/cutPoint" },
+        "to": { "$ref": "#/$defs/cutPoint" },
+        "label": { "$ref": "#/$defs/plainText" }
+      },
+      "unevaluatedProperties": false
+    },
+    "tempo": {
+      "type": "object",
+      "minProperties": 1,
+      "properties": {
+        "beat_unit": {
+          "enum": ["whole", "dotted_half", "half", "dotted_quarter", "quarter", "dotted_eighth", "eighth", "sixteenth"]
+        },
+        "bpm": { "type": "number", "exclusiveMinimum": 0 },
+        "bpm_min": { "type": "number", "exclusiveMinimum": 0 },
+        "bpm_max": { "type": "number", "exclusiveMinimum": 0 },
+        "strictness": { "enum": ["exact", "minimum", "range", "suggested", "unspecified"] },
+        "marking": { "$ref": "#/$defs/plainText" }
+      },
+      "dependentRequired": {
+        "bpm": ["beat_unit"],
+        "bpm_min": ["beat_unit", "bpm_max"],
+        "bpm_max": ["bpm_min"]
+      },
+      "not": { "type": "object", "required": ["bpm", "bpm_min"] },
+      "unevaluatedProperties": false
+    },
+    "trackPolicy": {
+      "type": "object",
+      "required": ["policy"],
+      "properties": {
+        "policy": { "$ref": "#/$defs/policyValue" },
+        "source": { "$ref": "#/$defs/plainText" },
+        "notes": { "$ref": "#/$defs/notes" }
+      },
+      "unevaluatedProperties": false
+    },
+    "perform": {
+      "type": "object",
+      "required": ["mode"],
+      "properties": {
+        "mode": { "enum": ["all", "choose_n", "announced"] },
+        "unit": { "enum": ["tonic", "item"] },
+        "count": { "type": "integer", "minimum": 1 },
+        "option_sets": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/pitchClass" } }
+        },
+        "chosen_by": { "$ref": "#/$defs/chosenBy" },
+        "revealed": { "enum": ["in_room", "day_of", "scheduled"] },
+        "revealed_on": { "$ref": "#/$defs/date" }
+      },
+      "unevaluatedProperties": false
+    },
+    "pitchRange": {
+      "type": "object",
+      "required": ["low", "high"],
+      "properties": {
+        "low": { "$ref": "#/$defs/pitch" },
+        "high": { "$ref": "#/$defs/pitch" }
+      },
+      "unevaluatedProperties": false
+    },
+
+    "scaleItem": {
+      "type": "object",
+      "required": ["scale"],
+      "properties": {
+        "scale": { "enum": ["major", "natural_minor", "harmonic_minor", "melodic_minor", "chromatic", "other"] },
+        "tonics": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/pitchClass" } },
+        "octaves": { "type": "integer", "minimum": 1, "maximum": 4 },
+        "range": { "$ref": "#/$defs/pitchRange" },
+        "contour": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/pitch" } },
+        "tempo": { "$ref": "#/$defs/tempo" },
+        "articulation": { "$ref": "#/$defs/plainText" },
+        "rhythm_pattern": { "$ref": "#/$defs/plainText" }
+      },
+      "unevaluatedProperties": false
+    },
+    "partKey": {
+      "type": "object",
+      "required": ["voice_parts", "key"],
+      "properties": {
+        "voice_parts": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/slug" } },
+        "key": { "$ref": "#/$defs/key" }
+      },
+      "unevaluatedProperties": false
+    },
+
+    "requirementScales": {
+      "type": "object",
+      "required": ["pitch_reference", "items"],
+      "properties": {
+        "pitch_reference": { "$ref": "#/$defs/pitchReference" },
+        "items": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/scaleItem" } },
+        "tempo": { "$ref": "#/$defs/tempo" },
+        "articulation": { "$ref": "#/$defs/plainText" },
+        "rhythm_pattern": { "$ref": "#/$defs/plainText" },
+        "memorized": { "type": "boolean" }
+      }
+    },
+    "requirementRudiments": {
+      "type": "object",
+      "required": ["items"],
+      "properties": {
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["name"],
+            "properties": {
+              "name": { "$ref": "#/$defs/plainText" },
+              "pas_number": { "type": "integer", "minimum": 1, "maximum": 40 }
+            },
+            "unevaluatedProperties": false
+          }
+        },
+        "style": { "$ref": "#/$defs/plainText" },
+        "tempo": { "$ref": "#/$defs/tempo" }
+      }
+    },
+    "requirementEtude": {
+      "type": "object",
+      "required": ["work", "cuts_status"],
+      "properties": {
+        "work": { "$ref": "#/$defs/work" },
+        "locator": { "$ref": "#/$defs/locator" },
+        "cuts_status": { "$ref": "#/$defs/cutsStatus" },
+        "cuts": { "type": "array", "items": { "$ref": "#/$defs/cut" } },
+        "tempo": { "$ref": "#/$defs/tempo" },
+        "roadmap": { "$ref": "#/$defs/plainText" }
+      }
+    },
+    "requirementSolo": {
+      "type": "object",
+      "required": ["mode"],
+      "properties": {
+        "mode": { "enum": ["assigned", "from_list", "free_choice"] },
+        "work": { "$ref": "#/$defs/work" },
+        "list": {
+          "type": "object",
+          "required": ["name"],
+          "properties": {
+            "name": { "$ref": "#/$defs/plainText" },
+            "url": { "$ref": "#/$defs/httpsUrl" }
+          },
+          "unevaluatedProperties": false
+        }
+      }
+    },
+    "requirementEnsembleExcerpt": {
+      "type": "object",
+      "required": ["literature", "work", "cuts_status"],
+      "properties": {
+        "literature": { "enum": ["orchestral", "band", "jazz"] },
+        "work": { "$ref": "#/$defs/work" },
+        "part": { "$ref": "#/$defs/plainText" },
+        "locator": { "$ref": "#/$defs/locator" },
+        "cuts_status": { "$ref": "#/$defs/cutsStatus" },
+        "cuts": { "type": "array", "items": { "$ref": "#/$defs/cut" } },
+        "tempo": { "$ref": "#/$defs/tempo" }
+      }
+    },
+    "requirementVocalExcerpt": {
+      "type": "object",
+      "required": ["work", "cuts_status"],
+      "properties": {
+        "work": { "$ref": "#/$defs/work" },
+        "part_keys": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/partKey" } },
+        "language": { "$ref": "#/$defs/plainText" },
+        "cuts_status": { "$ref": "#/$defs/cutsStatus" },
+        "cuts": { "type": "array", "items": { "$ref": "#/$defs/cut" } }
+      }
+    },
+    "requirementVocalRange": {
+      "type": "object",
+      "required": ["low", "high", "demonstrated_by"],
+      "properties": {
+        "low": { "$ref": "#/$defs/pitch" },
+        "high": { "$ref": "#/$defs/pitch" },
+        "demonstrated_by": { "enum": ["student_choice_vocalise", "prescribed_pattern"] },
+        "purpose": { "enum": ["placement", "screening"] }
+      }
+    },
+    "requirementSightReading": {
+      "type": "object",
+      "properties": {
+        "study_seconds": { "type": "integer", "minimum": 0 },
+        "length_measures": { "type": "integer", "minimum": 1 },
+        "keys": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/key" } },
+        "pitch_reference": { "$ref": "#/$defs/pitchReference" },
+        "meters": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/meter" } },
+        "criteria": { "$ref": "#/$defs/notes" }
+      }
+    },
+    "requirementImprovisation": {
+      "type": "object",
+      "properties": {
+        "form": { "$ref": "#/$defs/plainText" },
+        "choruses": { "type": "integer", "minimum": 1 },
+        "within": { "$ref": "#/$defs/slug" }
+      }
+    },
+    "requirementStyleDemonstration": {
+      "type": "object",
+      "required": ["styles"],
+      "properties": {
+        "styles": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/plainText" } },
+        "tempo": { "$ref": "#/$defs/tempo" },
+        "duration_measures": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "requirementOther": {
+      "type": "object",
+      "required": ["description"],
+      "properties": {
+        "description": { "$ref": "#/$defs/notes" }
+      }
+    },
+
+    "requirement": {
+      "type": "object",
+      "required": ["id", "type", "title"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "type": { "$ref": "#/$defs/requirementType" },
+        "title": { "$ref": "#/$defs/plainText" },
+        "applies_to": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/slug" } },
+        "stage": { "$ref": "#/$defs/slug" },
+        "perform": { "$ref": "#/$defs/perform" },
+        "performed_with": { "$ref": "#/$defs/performedWith" },
+        "backing_track": { "$ref": "#/$defs/trackPolicy" },
+        "click_track": { "$ref": "#/$defs/trackPolicy" },
+        "accompaniment": { "$ref": "#/$defs/trackPolicy" },
+        "weight_percent": { "$ref": "#/$defs/weightPercent" },
+        "notes": { "$ref": "#/$defs/notes" },
+        "display": { "type": "string", "minLength": 1, "maxLength": 1000 }
+      },
+      "patternProperties": { "^x-": true },
+      "allOf": [
+        { "if": { "properties": { "type": { "const": "scales" } }, "required": ["type"] }, "then": { "$ref": "#/$defs/requirementScales" } },
+        { "if": { "properties": { "type": { "const": "rudiments" } }, "required": ["type"] }, "then": { "$ref": "#/$defs/requirementRudiments" } },
+        { "if": { "properties": { "type": { "const": "etude" } }, "required": ["type"] }, "then": { "$ref": "#/$defs/requirementEtude" } },
+        { "if": { "properties": { "type": { "const": "solo" } }, "required": ["type"] }, "then": { "$ref": "#/$defs/requirementSolo" } },
+        { "if": { "properties": { "type": { "const": "ensemble_excerpt" } }, "required": ["type"] }, "then": { "$ref": "#/$defs/requirementEnsembleExcerpt" } },
+        { "if": { "properties": { "type": { "const": "vocal_excerpt" } }, "required": ["type"] }, "then": { "$ref": "#/$defs/requirementVocalExcerpt" } },
+        { "if": { "properties": { "type": { "const": "vocal_range" } }, "required": ["type"] }, "then": { "$ref": "#/$defs/requirementVocalRange" } },
+        { "if": { "properties": { "type": { "const": "sight_reading" } }, "required": ["type"] }, "then": { "$ref": "#/$defs/requirementSightReading" } },
+        { "if": { "properties": { "type": { "const": "improvisation" } }, "required": ["type"] }, "then": { "$ref": "#/$defs/requirementImprovisation" } },
+        { "if": { "properties": { "type": { "const": "style_demonstration" } }, "required": ["type"] }, "then": { "$ref": "#/$defs/requirementStyleDemonstration" } },
+        { "if": { "properties": { "type": { "const": "other" } }, "required": ["type"] }, "then": { "$ref": "#/$defs/requirementOther" } }
+      ],
+      "unevaluatedProperties": false
+    },
+    "selectionGroup": {
+      "type": "object",
+      "required": ["id", "choose", "options"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "choose": { "type": "integer", "minimum": 1 },
+        "chosen_by": { "$ref": "#/$defs/chosenBy" },
+        "weight_percent": { "$ref": "#/$defs/weightPercent" },
+        "options": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/slug" } }
+        }
+      },
+      "unevaluatedProperties": false
+    },
+
+    "submission": {
+      "type": "object",
+      "required": ["formats", "deadline_status"],
+      "properties": {
+        "formats": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "live_in_person", "live_remote", "recorded_audio", "recorded_video",
+              "director_nomination", "varies_by_district", "not_announced"
+            ]
+          }
+        },
+        "deadline": { "anyOf": [{ "$ref": "#/$defs/dateOrDateTime" }, { "type": "null" }] },
+        "deadline_kind": { "anyOf": [{ "enum": ["upload", "registration", "postmark"] }, { "type": "null" }] },
+        "deadline_status": { "enum": ["announced", "not_announced", "conflicting", "varies_by_district"] },
+        "late_deadline": { "anyOf": [{ "$ref": "#/$defs/dateOrDateTime" }, { "type": "null" }] },
+        "timezone": { "$ref": "#/$defs/timezone" },
+        "key_dates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["kind", "date"],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "materials_released", "registration_opens", "window_opens", "window_closes",
+                  "audition_day", "results_posted", "event"
+                ]
+              },
+              "date": { "$ref": "#/$defs/dateOrDateTime" },
+              "label": { "$ref": "#/$defs/plainText" },
+              "location": { "$ref": "#/$defs/plainText" }
+            },
+            "unevaluatedProperties": false
+          }
+        },
+        "portal_name": { "$ref": "#/$defs/plainText" },
+        "portal_url": { "anyOf": [{ "$ref": "#/$defs/httpsUrl" }, { "type": "null" }] },
+        "submitted_by": { "enum": ["student", "director", "either"] },
+        "fee": {
+          "type": "object",
+          "required": ["amount", "currency"],
+          "properties": {
+            "amount": { "type": "number", "minimum": 0 },
+            "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+            "per": { "enum": ["student", "instrument"] },
+            "late_amount": { "type": "number", "minimum": 0 }
+          },
+          "unevaluatedProperties": false
+        },
+        "recording": {
+          "type": "object",
+          "properties": {
+            "takes": { "enum": ["single_unedited", "per_item", "unspecified"] },
+            "editing_allowed": { "type": "boolean" },
+            "anonymized": { "type": "boolean" },
+            "file_types": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9]{2,5}$" } },
+            "camera_notes": { "$ref": "#/$defs/notes" }
+          },
+          "unevaluatedProperties": false
+        },
+        "backing_track": { "$ref": "#/$defs/trackPolicy" },
+        "click_track": { "$ref": "#/$defs/trackPolicy" },
+        "accompaniment": { "$ref": "#/$defs/trackPolicy" }
+      },
+      "patternProperties": { "^x-": true },
+      "unevaluatedProperties": false
+    },
+
+    "source": {
+      "type": "object",
+      "required": ["kind"],
+      "properties": {
+        "url": { "$ref": "#/$defs/httpsUrl" },
+        "kind": { "enum": ["web_page", "pdf", "portal", "email"] },
+        "title": { "$ref": "#/$defs/plainText" },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "hash_basis": { "enum": ["bytes", "normalized_text"] },
+        "document_version": { "$ref": "#/$defs/plainText" },
+        "archived_url": { "$ref": "#/$defs/httpsUrl" },
+        "access": { "enum": ["public", "member_gated"] },
+        "received_from_org": { "$ref": "#/$defs/plainText" },
+        "received_at": { "$ref": "#/$defs/dateOrDateTime" }
+      },
+      "dependentRequired": { "sha256": ["hash_basis"] },
+      "if": { "properties": { "kind": { "const": "email" } } },
+      "then": { "required": ["received_from_org", "received_at"] },
+      "else": { "required": ["url"] },
+      "patternProperties": { "^x-": true },
+      "unevaluatedProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["verification_status", "retrieved_at", "sources"],
+      "properties": {
+        "verification_status": { "$ref": "#/$defs/verificationStatus" },
+        "retrieved_at": { "$ref": "#/$defs/dateTime" },
+        "sources": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/source" } },
+        "source_urls": { "type": "array", "items": { "$ref": "#/$defs/httpsUrl" } },
+        "extraction": {
+          "type": "object",
+          "required": ["tool"],
+          "properties": {
+            "tool": { "$ref": "#/$defs/plainText" },
+            "model": { "$ref": "#/$defs/plainText" },
+            "prompt_version": { "$ref": "#/$defs/plainText" },
+            "run_url": { "$ref": "#/$defs/httpsUrl" }
+          },
+          "unevaluatedProperties": false
+        },
+        "verified_by": { "$ref": "#/$defs/slug" },
+        "verified_at": { "$ref": "#/$defs/dateTime" },
+        "verified_via": { "enum": ["github", "web_form", "email"] },
+        "independent_review": { "type": "boolean" }
+      },
+      "patternProperties": { "^x-": true },
+      "unevaluatedProperties": false
+    },
+    "sourceProvenance": {
+      "type": "object",
+      "$ref": "#/$defs/provenance",
+      "not": { "type": "object", "required": ["source_urls"] }
+    },
+    "changelog": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["revision", "date", "kind", "summary"],
+        "properties": {
+          "revision": { "type": "integer", "minimum": 1 },
+          "date": { "$ref": "#/$defs/date" },
+          "kind": { "enum": ["initial", "authority_errata", "transcription_fix", "date_change", "verification"] },
+          "summary": { "type": "string", "minLength": 1, "maxLength": 300 },
+          "requirement_ids": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/slug" } }
+        },
+        "unevaluatedProperties": false
+      }
+    },
+
+    "authority": {
+      "type": "object",
+      "required": ["id", "name"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "name": { "$ref": "#/$defs/plainText" },
+        "url": { "$ref": "#/$defs/httpsUrl" }
+      },
+      "unevaluatedProperties": false
+    },
+    "ensemble": {
+      "type": "object",
+      "required": ["name"],
+      "properties": { "name": { "$ref": "#/$defs/plainText" } },
+      "unevaluatedProperties": false
+    },
+    "feeds": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/slug" } },
+    "pathway": {
+      "type": "object",
+      "required": ["entry", "stages"],
+      "properties": {
+        "entry": { "enum": ["direct", "qualifying_stage"] },
+        "stages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "level", "name", "role"],
+            "properties": {
+              "id": { "$ref": "#/$defs/slug" },
+              "level": { "enum": ["district", "region", "state"] },
+              "name": { "$ref": "#/$defs/plainText" },
+              "role": { "enum": ["prerequisite", "audition", "seating"] },
+              "info_url": { "$ref": "#/$defs/httpsUrl" }
+            },
+            "unevaluatedProperties": false
+          }
+        }
+      },
+      "unevaluatedProperties": false
+    },
+    "eligibility": {
+      "type": "object",
+      "properties": {
+        "grades": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "integer", "minimum": 1, "maximum": 12 } },
+        "notes": { "$ref": "#/$defs/notes" },
+        "url": { "$ref": "#/$defs/httpsUrl" }
+      },
+      "unevaluatedProperties": false
+    },
+    "equipment": {
+      "type": "object",
+      "minProperties": 1,
+      "properties": {
+        "provided": { "type": "array", "items": { "$ref": "#/$defs/plainText" } },
+        "bring": { "type": "array", "items": { "$ref": "#/$defs/plainText" } }
+      },
+      "unevaluatedProperties": false
+    },
+    "rotation": {
+      "type": "object",
+      "required": ["scheme", "position"],
+      "properties": {
+        "scheme": { "$ref": "#/$defs/slug" },
+        "position": { "type": "string", "minLength": 1, "maxLength": 20 },
+        "label": { "$ref": "#/$defs/plainText" },
+        "previous_occurrence": { "$ref": "#/$defs/packetId" },
+        "length": { "type": "integer", "minimum": 2 }
+      },
+      "unevaluatedProperties": false
+    },
+    "candidate": {
+      "type": "object",
+      "required": ["label"],
+      "properties": {
+        "label": { "$ref": "#/$defs/plainText" },
+        "instruments": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/slug" } },
+        "voice_parts": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/slug" } },
+        "part": { "$ref": "#/$defs/slug" }
+      },
+      "anyOf": [{ "required": ["instruments"] }, { "required": ["voice_parts"] }],
+      "unevaluatedProperties": false
+    }
+  }
+}
