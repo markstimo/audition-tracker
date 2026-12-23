@@ -1,0 +1,16 @@
+schema_version: "0.1.0"
+country: US
+region: WV
+name: West Virginia
+timezone: America/New_York
+authorities:
+  - id: wv-band
+    name: West Virginia All-State Band
+    url: https://wvallstateband.com
+allowed_source_prefixes:
+  - https://wvallstateband.com/
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-12-23T18:00:00Z"
+  sources:
+    - { url: "https://wvallstateband.com/audition-music-for-2026-2027", kind: web_page }

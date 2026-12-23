@@ -1,0 +1,20 @@
+schema_version: "0.1.0"
+id: US/WV/2026-2027/concert-band/clarinet
+status: published
+requirements_status: not_announced
+revision: 1
+candidate:
+  label: B-flat Clarinet
+  instruments: [clarinet-bb]
+requirements: []
+changelog:
+  - { revision: 1, date: "2026-12-23", kind: initial, summary: "CI test packet; requirements not announced." }
+provenance:
+  verification_status: human_verified
+  retrieved_at: "2026-12-23T18:00:00Z"
+  verified_by: nobody
+  verified_at: "2026-12-23T18:30:00Z"
+  verified_via: email
+  independent_review: false
+  sources:
+    - { url: "https://wvallstateband.com/audition-music-for-2026-2027", kind: web_page }
