@@ -1,0 +1,54 @@
+# Unverified transcription from the live 2026-2027 audition music page.
+schema_version: "0.1.0"
+id: US/WV/2026-2027/concert-band/flute
+status: published
+requirements_status: complete
+revision: 1
+candidate:
+  label: Flute
+  instruments: [flute]
+requirements:
+  - id: major-scales
+    type: scales
+    title: Major scales
+    pitch_reference: written
+    items:
+      - { scale: major, tonics: [G, D, A, E, F, Bb, Eb, Ab], octaves: 2 }
+      - { scale: major, tonics: [C], octaves: 3 }
+    articulation: "Slur up, tongue down"
+    rhythm_pattern: "quarter-eighth pattern"
+    notes: "The source asks for major scales through 4 sharps and 4 flats, two octaves, and C major in three octaves."
+  - id: chromatic-scale
+    type: scales
+    title: C chromatic scale
+    pitch_reference: written
+    items:
+      - { scale: chromatic, tonics: [C], octaves: 3 }
+    articulation: "Slur up, tongue down"
+    rhythm_pattern: "quarter-eighth pattern"
+  - id: etude-1
+    type: etude
+    title: Etude 1
+    work: { title: "18 Small Etudes", composer: "Andersen, Joachim", catalog_number: "Op. 41" }
+    locator: { number: "5", movement: Allegretto }
+    cuts_status: entire
+    notes: "The requirements page names this etude and provides a PDF. It does not publish a measure cut."
+  - id: etude-2
+    type: etude
+    title: Etude 2
+    work: { title: "24 Etudes for the Flute", composer: "Andersen, Joachim", catalog_number: "Op. 33" }
+    locator: { number: "19", movement: Adagio }
+    cuts_status: entire
+    notes: "The requirements page names this etude and provides a PDF. It does not publish a measure cut."
+  - id: solo
+    type: solo
+    title: Solo
+    mode: free_choice
+    notes: "Selected by the student and teacher. A copy must be brought for the judge."
+changelog:
+  - { revision: 1, date: "2026-12-24", kind: initial, summary: "Initial entry from the live audition music page." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-12-24T16:40:00Z"
+  sources:
+    - { url: "https://wvallstateband.com/audition-music-for-2026-2027", kind: web_page, title: Audition Music for 2026-2027 }

@@ -1,0 +1,57 @@
+# Unverified transcription from the live 2026-2027 audition music page.
+schema_version: "0.1.0"
+id: US/WV/2026-2027/concert-band/clarinet
+status: published
+requirements_status: complete
+revision: 1
+candidate:
+  label: B-flat Clarinet
+  instruments: [clarinet-bb]
+requirements:
+  - id: major-scales
+    type: scales
+    title: Major scales
+    pitch_reference: written
+    items:
+      - { scale: major, tonics: [E, F, G], octaves: 3 }
+      - { scale: major, tonics: [C, Bb, Eb, Ab, D, A], octaves: 2 }
+    tempo: { beat_unit: quarter, bpm: 120, strictness: unspecified }
+    articulation: "Slur up, tongue down"
+    rhythm_pattern: "quarter-eighth pattern"
+    notes: "The source asks for major scales through 4 sharps and 4 flats, with E, F, and G in three octaves and the other listed keys in two octaves."
+  - id: chromatic-scale
+    type: scales
+    title: Chromatic scale
+    pitch_reference: written
+    items:
+      - { scale: chromatic, range: { low: E3, high: G6 } }
+    tempo: { beat_unit: quarter, bpm: 80, strictness: unspecified }
+    articulation: "Slur up, tongue down"
+    rhythm_pattern: "16th notes"
+    notes: "The source gives the range as low E to high G, three octaves plus 4 notes."
+  - id: etude-1
+    type: etude
+    title: Etude 1
+    work: { title: "32 Etudes", composer: "Rose, C." }
+    locator: { number: "3" }
+    cuts_status: entire
+    notes: "The requirements page names this etude and provides a PDF. It does not publish a measure cut."
+  - id: etude-2
+    type: etude
+    title: Etude 2
+    work: { title: "32 Etudes", composer: "Rose, C." }
+    locator: { number: "20" }
+    cuts_status: entire
+    notes: "The requirements page names this etude and provides a PDF. It does not publish a measure cut."
+  - id: solo
+    type: solo
+    title: Solo
+    mode: free_choice
+    notes: "Selected by the student and teacher. A copy must be brought for the judge."
+changelog:
+  - { revision: 1, date: "2026-12-24", kind: initial, summary: "Initial entry from the live audition music page." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-12-24T16:40:00Z"
+  sources:
+    - { url: "https://wvallstateband.com/audition-music-for-2026-2027", kind: web_page, title: Audition Music for 2026-2027 }
