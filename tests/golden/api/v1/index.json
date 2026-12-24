@@ -40,7 +40,105 @@
       "country": "US",
       "region": "WV",
       "name": "West Virginia",
-      "cycles": []
+      "cycles": [
+        {
+          "cycle": "2026-2027",
+          "bundle_url": "bundles/US/WV/2026-2027.json",
+          "bundle_sha256": "eb0cd326896486e52b01dd100650987e04101ccf4457c240a2d85bd8218fdd49",
+          "packet_count": 3,
+          "verification": {
+            "unverified": 3,
+            "llm_extracted": 0,
+            "human_verified": 0
+          },
+          "ensembles": [
+            {
+              "ensemble_id": "concert-band",
+              "ensemble_type": "concert-band",
+              "level": "high_school",
+              "name": "West Virginia All-State Band",
+              "authority": {
+                "name": "West Virginia Bandmasters Association",
+                "url": "https://wvallstateband.com/"
+              },
+              "revision": 1,
+              "submission": {
+                "formats": [
+                  "live_in_person"
+                ],
+                "deadline": "2026-10-10",
+                "deadline_status": "announced",
+                "deadline_kind": "postmark",
+                "late_deadline": "2026-10-17",
+                "timezone": "America/New_York",
+                "portal_url": null,
+                "backing_track": "unspecified",
+                "click_track": "unspecified"
+              },
+              "provenance": {
+                "verification_status": "unverified",
+                "retrieved_at": "2026-12-24T16:40:00Z",
+                "source_urls": [
+                  "https://wvallstateband.com/high-school-information",
+                  "https://wvallstateband.com/audition-information",
+                  "https://wvallstateband.com/files/1427987/2026%20Eligibility%20Doc"
+                ]
+              },
+              "fed_by": [],
+              "candidates": [
+                {
+                  "id": "US/WV/2026-2027/concert-band/clarinet",
+                  "label": "B-flat Clarinet",
+                  "instruments": [
+                    "clarinet-bb"
+                  ],
+                  "voice_parts": [],
+                  "part": null,
+                  "status": "published",
+                  "requirements_status": "complete",
+                  "revision": 1,
+                  "packet_sha256": "593fd7dd3a8cd5925de6c999cc2dc5327f75e9c2d1129a72a99069512a3291f5",
+                  "content_sha256": "530eaf9d3d530426cbdd00fa87037af2f46aa3f0ac43604838b703f804b22e0a",
+                  "verification_status": "unverified",
+                  "retrieved_at": "2026-12-24T16:40:00Z"
+                },
+                {
+                  "id": "US/WV/2026-2027/concert-band/flute",
+                  "label": "Flute",
+                  "instruments": [
+                    "flute"
+                  ],
+                  "voice_parts": [],
+                  "part": null,
+                  "status": "published",
+                  "requirements_status": "complete",
+                  "revision": 1,
+                  "packet_sha256": "d10e711aaf3e0bf7054090ba8c8b1c76c1a159fe989006c6b1959e6d60df52c3",
+                  "content_sha256": "735caf5c815d0dfa522a3485b4e6307d7dcf21313fb39c8711ce7f4e9d019d2a",
+                  "verification_status": "unverified",
+                  "retrieved_at": "2026-12-24T16:40:00Z"
+                },
+                {
+                  "id": "US/WV/2026-2027/concert-band/trumpet",
+                  "label": "Trumpet",
+                  "instruments": [
+                    "trumpet-bb"
+                  ],
+                  "voice_parts": [],
+                  "part": null,
+                  "status": "published",
+                  "requirements_status": "complete",
+                  "revision": 1,
+                  "packet_sha256": "aa18cbe2db4d589365f4bff26e7b7f1fd11c87e7d4bdb0965a9761390cf37e96",
+                  "content_sha256": "cc53494c663bb5ccb5b98ec9998b110c6b19ffd6d62e254deba31bf72f60c93c",
+                  "verification_status": "unverified",
+                  "retrieved_at": "2026-12-24T16:40:00Z"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "country": "ZZ",
