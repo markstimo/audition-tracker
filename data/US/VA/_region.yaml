@@ -1,0 +1,27 @@
+# Unverified stub. Confirm these URLs before seeding packets.
+schema_version: "0.1.0"
+country: US
+region: VA
+name: Virginia
+timezone: America/New_York
+authorities:
+  - id: vboda
+    name: Virginia Band and Orchestra Directors Association
+    url: https://vboda.org/
+  - id: vcda
+    name: Virginia Choral Directors Association
+    url: https://www.vcda.net/
+allowed_source_prefixes:
+  - https://vboda.org/
+  - https://www.vboda.org/
+  - https://www.vcda.net/
+  - https://vcda.net/
+  - https://www.vmea.com/
+  - https://vmea.com/
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-12-24T15:00:00Z"
+  sources:
+    - { url: "https://vboda.org/", kind: web_page, title: Virginia Band and Orchestra Directors Association }
+    - { url: "https://www.vcda.net/", kind: web_page, title: Virginia Choral Directors Association }
+    - { url: "https://www.vmea.com/", kind: web_page, title: Virginia Music Educators Association }

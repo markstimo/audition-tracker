@@ -1,0 +1,19 @@
+# Unverified stub. Confirm these URLs before seeding packets.
+schema_version: "0.1.0"
+country: US
+region: OH
+name: Ohio
+timezone: America/New_York
+authorities:
+  - id: omea
+    name: Ohio Music Education Association
+    url: https://omea-ohio.org/
+allowed_source_prefixes:
+  - https://omea-ohio.org/
+  - https://www.omea-ohio.org/
+  - https://app.getacceptd.com/omea
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-12-24T15:00:00Z"
+  sources:
+    - { url: "https://omea-ohio.org/", kind: web_page, title: Ohio Music Education Association }

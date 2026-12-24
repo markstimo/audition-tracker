@@ -25,7 +25,7 @@ Every packet carries `verification_status`:
 - `llm_extracted` — drafted from a source by extraction
 - `human_verified` — a listed verifier compared it with the source
 
-A new source prefix or verifier must land in its own pull request before data can rely on it. CI reads the allowlist and verifier list from the base branch.
+A new source prefix or verifier must land in its own pull request before data can rely on it. CI reads the allowlist and verifier list from the base branch. The first `_region.yaml` for a region may cite the prefixes it introduces, because that file is the allowlist.
 
 ## Pull requests
 

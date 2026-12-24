@@ -168,6 +168,28 @@ describe("validator command", () => {
     assert.equal(result.status, 2);
   });
 
+  test("a new region file may cite the prefixes it introduces", () => {
+    const tracked = spawnSync("git", ["ls-files", "--error-unmatch", "data/US/WV/_region.yaml"], {
+      cwd: REPO_ROOT,
+      encoding: "utf8",
+    });
+    let base = "HEAD";
+    if (tracked.status === 0) {
+      const added = spawnSync(
+        "git",
+        ["log", "--diff-filter=A", "--format=%H", "--", "data/US/WV/_region.yaml"],
+        { cwd: REPO_ROOT, encoding: "utf8" },
+      );
+      const first = added.stdout.trim().split("\n").filter(Boolean).at(-1);
+      base = `${first}^`;
+    }
+    const result = spawnSync(process.execPath, ["scripts/validate.mjs", "data", `--changed-since=${base}`], {
+      cwd: REPO_ROOT,
+      encoding: "utf8",
+    });
+    assert.equal(result.status, 0, result.stdout + result.stderr);
+  });
+
   test("strict mode promotes a stale-retrieval warning", () => {
     const plain = spawnSync(
       process.execPath,

@@ -64,7 +64,9 @@ describe("build", () => {
       const secondIndex = JSON.parse(await readFile(join(second, "api/v1/index.json"), "utf8"));
       assert.notEqual(firstIndex.generated_at, secondIndex.generated_at);
       assert.notEqual(firstIndex.source_commit, secondIndex.source_commit);
-      assert.equal(firstIndex.regions[0].cycles[0].bundle_sha256, secondIndex.regions[0].cycles[0].bundle_sha256);
+      const firstFixture = firstIndex.regions.find((region) => region.country === "ZZ" && region.region === "EX");
+      const secondFixture = secondIndex.regions.find((region) => region.country === "ZZ" && region.region === "EX");
+      assert.equal(firstFixture.cycles[0].bundle_sha256, secondFixture.cycles[0].bundle_sha256);
     } finally {
       await rm(first, { recursive: true, force: true });
       await rm(second, { recursive: true, force: true });
@@ -81,7 +83,8 @@ describe("build", () => {
       ]);
       assert.equal(built.status, 0, built.stderr);
       const index = JSON.parse(await readFile(join(out, "api/v1/index.json"), "utf8"));
-      assert.deepEqual(index.regions, []);
+      assert.deepEqual(index.regions.map((region) => region.region), ["KY", "OH", "PA", "VA", "WV"]);
+      assert.ok(index.regions.every((region) => region.country === "US" && region.cycles.length === 0));
     } finally {
       await rm(out, { recursive: true, force: true });
     }
