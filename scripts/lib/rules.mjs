@@ -68,7 +68,9 @@ async function prefixesFromBase(ref, file) {
   // a region file is the region file itself.
   const path = file.kind === "region" ? relative(REPO_ROOT, file.abs) : regionPath;
   const text = showFile(ref, path.split(sep).join("/"));
-  if (!text) return [];
+  // A region that is not on the base ref is introducing its allowlist.
+  // Use the working-tree prefixes so that first _region.yaml can cite them.
+  if (!text) return file.data?.allowed_source_prefixes ?? [];
   const data = parse(text);
   return data?.allowed_source_prefixes ?? [];
 }

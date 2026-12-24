@@ -1,0 +1,28 @@
+# Unverified stub. Confirm these URLs before seeding packets.
+schema_version: "0.1.0"
+country: US
+region: WV
+name: West Virginia
+timezone: America/New_York
+authorities:
+  - id: wvmea
+    name: West Virginia Music Educators Association
+    url: https://www.wvmea.org/
+  - id: wvvma
+    name: West Virginia Vocal Music Association
+    url: https://www.wvvma.com/
+allowed_source_prefixes:
+  - https://www.wvmea.org/
+  - https://wvmea.org/
+  - https://wvallstateband.com/
+  - https://www.wvvma.com/
+  - https://wvvma.com/
+  - https://sites.google.com/site/westvirginiaallstateorchestra/
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-12-24T15:00:00Z"
+  sources:
+    - { url: "https://www.wvmea.org/", kind: web_page, title: West Virginia Music Educators Association }
+    - { url: "https://wvallstateband.com/", kind: web_page, title: West Virginia All-State Band }
+    - { url: "https://www.wvvma.com/", kind: web_page, title: West Virginia Vocal Music Association }
+    - { url: "https://sites.google.com/site/westvirginiaallstateorchestra/", kind: web_page, title: WV All-State Orchestra }

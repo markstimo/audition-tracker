@@ -13,6 +13,36 @@
   },
   "regions": [
     {
+      "country": "US",
+      "region": "KY",
+      "name": "Kentucky",
+      "cycles": []
+    },
+    {
+      "country": "US",
+      "region": "OH",
+      "name": "Ohio",
+      "cycles": []
+    },
+    {
+      "country": "US",
+      "region": "PA",
+      "name": "Pennsylvania",
+      "cycles": []
+    },
+    {
+      "country": "US",
+      "region": "VA",
+      "name": "Virginia",
+      "cycles": []
+    },
+    {
+      "country": "US",
+      "region": "WV",
+      "name": "West Virginia",
+      "cycles": []
+    },
+    {
       "country": "ZZ",
       "region": "EX",
       "name": "Example Region",

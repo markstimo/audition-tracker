@@ -1,0 +1,18 @@
+# Unverified stub. Confirm these URLs before seeding packets.
+schema_version: "0.1.0"
+country: US
+region: PA
+name: Pennsylvania
+timezone: America/New_York
+authorities:
+  - id: pmea
+    name: Pennsylvania Music Educators Association
+    url: https://www.pmea.net/
+allowed_source_prefixes:
+  - https://www.pmea.net/
+  - https://pmea.net/
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-12-24T15:00:00Z"
+  sources:
+    - { url: "https://www.pmea.net/", kind: web_page, title: Pennsylvania Music Educators Association }

@@ -12,7 +12,11 @@ export function refExists(ref) {
 
 export function showFile(ref, path) {
   try {
-    return execFileSync("git", ["show", `${ref}:${path}`], { cwd: REPO_ROOT, encoding: "utf8" });
+    return execFileSync("git", ["show", `${ref}:${path}`], {
+      cwd: REPO_ROOT,
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "ignore"],
+    });
   } catch {
     return null;
   }

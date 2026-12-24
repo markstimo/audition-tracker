@@ -1,0 +1,20 @@
+# Unverified stub. Confirm these URLs before seeding packets.
+# Kentucky All-State materials sit behind school registration; this file
+# records only the public association site until those terms are confirmed.
+schema_version: "0.1.0"
+country: US
+region: KY
+name: Kentucky
+timezone: America/New_York
+authorities:
+  - id: kmea
+    name: Kentucky Music Educators Association
+    url: https://www.kmea.org/
+allowed_source_prefixes:
+  - https://www.kmea.org/
+  - https://kmea.org/
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-12-24T15:00:00Z"
+  sources:
+    - { url: "https://www.kmea.org/", kind: web_page, title: Kentucky Music Educators Association }
