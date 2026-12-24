@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Guidance for directors
+    url: https://github.com/markstimo/audition-tracker/blob/main/docs/for-directors.md
+    about: How to send an official update without attaching music or creating extra accounts.
+  - name: No GitHub account
+    url: https://github.com/markstimo/audition-tracker/blob/main/docs/for-directors.md
+    about: The no-account web form and project mailbox are not live yet. Use the directors guide, or ask someone with a GitHub account to open the form.

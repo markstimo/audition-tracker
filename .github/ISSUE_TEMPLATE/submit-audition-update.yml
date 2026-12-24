@@ -1,0 +1,130 @@
+name: Submit an audition update
+description: Report a new posting, date change, official correction, or confirmation.
+title: "Audition update: "
+labels: [audition-update, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Paste a link to the official page or PDF. Do not attach PDFs or photos of music.
+        This project stores citations, cuts, tempos, and source URLs only.
+  - type: dropdown
+    id: state
+    attributes:
+      label: State
+      options:
+        - WV
+        - OH
+        - PA
+        - VA
+        - KY
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: school-year
+    attributes:
+      label: School year
+      options:
+        - 2026-2027
+        - 2027-2028
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options:
+        - High school
+        - Middle school
+    validations:
+      required: true
+  - type: dropdown
+    id: ensemble
+    attributes:
+      label: Ensemble
+      multiple: true
+      options:
+        - Concert Band
+        - Jazz Band
+        - Orchestra
+        - Choir
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: instrument
+    attributes:
+      label: Instrument or voice part
+      description: "All is accepted."
+      placeholder: Clarinet, Violin I, Soprano I, or All
+  - type: dropdown
+    id: update-kind
+    attributes:
+      label: What kind of update
+      options:
+        - New requirements posted
+        - Deadline or date change
+        - Official correction from the association
+        - Mistake in this site's data
+        - Audition method or portal change
+        - I checked this and it is correct
+    validations:
+      required: true
+  - type: dropdown
+    id: availability
+    attributes:
+      label: How the official information is available
+      options:
+        - Public web page or PDF
+        - Behind a login
+        - Emailed to directors
+    validations:
+      required: true
+  - type: input
+    id: source-link
+    attributes:
+      label: Official source link
+      description: Leave blank if it was emailed.
+      placeholder: https://
+  - type: input
+    id: document-version
+    attributes:
+      label: Date or version shown on the document or email
+      placeholder: Rev. 15 Sept 2026
+  - type: textarea
+    id: what-changed
+    attributes:
+      label: What changed, in your own words
+      description: Do not paste copyrighted music. Describe the change.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details if you have them
+      description: Book, etude number, measures, tempo. No attachments.
+      render: text
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your role
+      options:
+        - Band director
+        - Choir director
+        - Orchestra director
+        - Private teacher
+        - Student or parent
+        - Association officer
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: This information comes from an official source.
+          required: true
+        - label: I am not uploading copyrighted music.
+          required: true
+        - label: I understand a reviewer will check this before it is published.
+          required: true
