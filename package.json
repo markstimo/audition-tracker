@@ -13,7 +13,8 @@
     "lint:forms": "node scripts/lint-forms.mjs",
     "build:schemas": "node scripts/build-schemas.mjs",
     "validate": "node scripts/validate.mjs",
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "watch:sources": "node scripts/source-watch.mjs"
   },
   "dependencies": {
     "ajv": "^8.20.0",

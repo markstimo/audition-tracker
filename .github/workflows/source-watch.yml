@@ -1,0 +1,30 @@
+name: source-watch
+
+on:
+  schedule:
+    # Mondays 12:00 UTC
+    - cron: "0 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: source-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Watch official sources
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/source-watch.mjs --update-issues
