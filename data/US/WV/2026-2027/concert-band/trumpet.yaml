@@ -1,0 +1,57 @@
+# Unverified transcription from the live 2026-2027 audition music page.
+schema_version: "0.1.0"
+id: US/WV/2026-2027/concert-band/trumpet
+status: published
+requirements_status: complete
+revision: 1
+candidate:
+  label: Trumpet
+  instruments: [trumpet-bb]
+requirements:
+  - id: major-scales
+    type: scales
+    title: Major scales
+    pitch_reference: written
+    items:
+      - { scale: major, tonics: [C, G, D, A, E, F, Bb, Eb, Ab] }
+    articulation: "Slur up, tongue down"
+    rhythm_pattern: "quarter-eighth pattern"
+    notes: "The source asks for major scales through 4 sharps and 4 flats and does not state octave counts."
+  - id: chromatic-scale
+    type: scales
+    title: Chromatic scale
+    pitch_reference: written
+    items:
+      - { scale: chromatic }
+    articulation: "Slur up, tongue down"
+    rhythm_pattern: "eighth notes"
+    notes: "Low C to high C, back down to low F-sharp, and back up to low C. Octave numbers are not printed on the source page."
+  - id: etude-1
+    type: etude
+    title: Etude 1
+    work: { title: "Twenty-Seven Melodious and Rhythmical Exercises", composer: "Small, J. L." }
+    locator: { number: "8" }
+    cuts_status: published
+    cuts:
+      - { from: { measure: 1 }, to: { measure: 40 } }
+    tempo: { beat_unit: dotted_quarter, bpm: 68, strictness: unspecified }
+  - id: etude-2
+    type: etude
+    title: Etude 2
+    work: { title: "Etudes de Style", composer: "Arban, J. B." }
+    locator: { number: "2" }
+    cuts_status: entire
+    tempo: { beat_unit: quarter, bpm: 62, strictness: unspecified }
+    notes: "The requirements page names this etude and does not publish a measure cut."
+  - id: solo
+    type: solo
+    title: Solo
+    mode: free_choice
+    notes: "Selected by the student and teacher. A copy must be brought for the adjudicator."
+changelog:
+  - { revision: 1, date: "2026-12-24", kind: initial, summary: "Initial entry from the live audition music page." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-12-24T16:40:00Z"
+  sources:
+    - { url: "https://wvallstateband.com/audition-music-for-2026-2027", kind: web_page, title: Audition Music for 2026-2027 }

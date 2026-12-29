@@ -84,7 +84,10 @@ describe("build", () => {
       assert.equal(built.status, 0, built.stderr);
       const index = JSON.parse(await readFile(join(out, "api/v1/index.json"), "utf8"));
       assert.deepEqual(index.regions.map((region) => region.region), ["KY", "OH", "PA", "VA", "WV"]);
-      assert.ok(index.regions.every((region) => region.country === "US" && region.cycles.length === 0));
+      const westVirginia = index.regions.find((region) => region.region === "WV");
+      assert.equal(westVirginia.cycles[0].cycle, "2026-2027");
+      assert.ok(westVirginia.cycles[0].packet_count >= 2);
+      assert.ok(index.regions.filter((region) => region.region !== "WV").every((region) => region.cycles.length === 0));
     } finally {
       await rm(out, { recursive: true, force: true });
     }

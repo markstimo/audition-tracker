@@ -1,0 +1,46 @@
+# Unverified transcription from the live WV All-State Band pages.
+schema_version: "0.1.0"
+ensemble_type: concert-band
+level: high_school
+ensemble:
+  name: West Virginia All-State Band
+feeds: []
+authority: wvbma
+pathway:
+  entry: direct
+  stages:
+    - id: state-audition
+      level: state
+      name: High School All-State Band Audition
+      role: audition
+      info_url: https://wvallstateband.com/audition-information
+eligibility:
+  notes: "If the school offers band, enrollment in that ensemble is required. Applicants must be sponsored by their primary ensemble director, who must be a current WVMEA/NAfME member."
+  url: https://wvallstateband.com/files/1427987/2026%20Eligibility%20Doc
+submission:
+  formats: [live_in_person]
+  deadline: "2026-10-10"
+  deadline_kind: postmark
+  deadline_status: announced
+  late_deadline: "2026-10-17"
+  key_dates:
+    - { kind: audition_day, date: "2026-12-04", location: "Christ Church United Methodist Church, Charleston, WV" }
+    - { kind: audition_day, date: "2026-12-05", location: "Canady Creative Arts Center, Morgantown, WV" }
+    - { kind: results_posted, date: "2026-12-08" }
+    - { kind: event, date: "2027-03-06", label: High School All-State Band performance, location: Charleston Civic Center }
+  submitted_by: director
+  fee: { amount: 20, currency: USD, per: instrument, late_amount: 30 }
+revision: 1
+changelog:
+  - { revision: 1, date: "2026-12-24", kind: initial, summary: "Initial entry from the live high school band pages." }
+provenance:
+  verification_status: unverified
+  retrieved_at: "2026-12-24T16:40:00Z"
+  sources:
+    - { url: "https://wvallstateband.com/high-school-information", kind: web_page, title: High School Information }
+    - { url: "https://wvallstateband.com/audition-information", kind: web_page, title: Audition Information }
+    - url: "https://wvallstateband.com/files/1427987/2026%20Eligibility%20Doc"
+      kind: pdf
+      title: 2026 Eligibility Doc
+      sha256: "38984c6d743103c65eea923c071d113352cce8df9d0e89cc51358391e70dc57d"
+      hash_basis: bytes

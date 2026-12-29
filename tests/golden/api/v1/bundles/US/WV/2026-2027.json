@@ -1,0 +1,741 @@
+{
+  "api": "v1",
+  "schema_version": "0.1.0",
+  "country": "US",
+  "region": "WV",
+  "cycle": "2026-2027",
+  "packets": [
+    {
+      "schema_version": "0.1.0",
+      "id": "US/WV/2026-2027/concert-band/clarinet",
+      "fixture": false,
+      "country": "US",
+      "region": "WV",
+      "cycle": "2026-2027",
+      "ensemble_id": "concert-band",
+      "ensemble_type": "concert-band",
+      "level": "high_school",
+      "status": "published",
+      "requirements_status": "complete",
+      "revision": 1,
+      "changelog": [
+        {
+          "revision": 1,
+          "date": "2026-12-24",
+          "kind": "initial",
+          "summary": "Initial entry from the live audition music page."
+        }
+      ],
+      "ensemble_revision": 1,
+      "ensemble_changelog": [
+        {
+          "revision": 1,
+          "date": "2026-12-24",
+          "kind": "initial",
+          "summary": "Initial entry from the live high school band pages."
+        }
+      ],
+      "authority": {
+        "id": "wvbma",
+        "name": "West Virginia Bandmasters Association",
+        "url": "https://wvallstateband.com/"
+      },
+      "ensemble": {
+        "name": "West Virginia All-State Band"
+      },
+      "feeds": [],
+      "candidate": {
+        "label": "B-flat Clarinet",
+        "instruments": [
+          "clarinet-bb"
+        ]
+      },
+      "pathway": {
+        "entry": "direct",
+        "stages": [
+          {
+            "id": "state-audition",
+            "level": "state",
+            "name": "High School All-State Band Audition",
+            "role": "audition",
+            "info_url": "https://wvallstateband.com/audition-information"
+          }
+        ]
+      },
+      "eligibility": {
+        "notes": "If the school offers band, enrollment in that ensemble is required. Applicants must be sponsored by their primary ensemble director, who must be a current WVMEA/NAfME member.",
+        "url": "https://wvallstateband.com/files/1427987/2026%20Eligibility%20Doc"
+      },
+      "requirements": [
+        {
+          "id": "major-scales",
+          "type": "scales",
+          "title": "Major scales",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "major",
+              "tonics": [
+                "E",
+                "F",
+                "G"
+              ],
+              "octaves": 3
+            },
+            {
+              "scale": "major",
+              "tonics": [
+                "C",
+                "Bb",
+                "Eb",
+                "Ab",
+                "D",
+                "A"
+              ],
+              "octaves": 2
+            }
+          ],
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 120,
+            "strictness": "unspecified"
+          },
+          "articulation": "Slur up, tongue down",
+          "rhythm_pattern": "quarter-eighth pattern",
+          "notes": "The source asks for major scales through 4 sharps and 4 flats, with E, F, and G in three octaves and the other listed keys in two octaves.",
+          "display": "Major scales on E, F and G, 3 octaves; and major scales on C, Bb, Eb, Ab, D and A, 2 octaves. Written pitch. Tempo quarter = 120. Slur up, tongue down. Rhythm: quarter-eighth pattern."
+        },
+        {
+          "id": "chromatic-scale",
+          "type": "scales",
+          "title": "Chromatic scale",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "chromatic",
+              "range": {
+                "low": "E3",
+                "high": "G6"
+              }
+            }
+          ],
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 80,
+            "strictness": "unspecified"
+          },
+          "articulation": "Slur up, tongue down",
+          "rhythm_pattern": "16th notes",
+          "notes": "The source gives the range as low E to high G, three octaves plus 4 notes.",
+          "display": "Chromatic scale, from E3 to G6. Written pitch. Tempo quarter = 80. Slur up, tongue down. Rhythm: 16th notes."
+        },
+        {
+          "id": "etude-1",
+          "type": "etude",
+          "title": "Etude 1",
+          "work": {
+            "title": "32 Etudes",
+            "composer": "Rose, C."
+          },
+          "locator": {
+            "number": "3"
+          },
+          "cuts_status": "entire",
+          "notes": "The requirements page names this etude and provides a PDF. It does not publish a measure cut.",
+          "display": "32 Etudes by Rose, C., No. 3: the whole piece."
+        },
+        {
+          "id": "etude-2",
+          "type": "etude",
+          "title": "Etude 2",
+          "work": {
+            "title": "32 Etudes",
+            "composer": "Rose, C."
+          },
+          "locator": {
+            "number": "20"
+          },
+          "cuts_status": "entire",
+          "notes": "The requirements page names this etude and provides a PDF. It does not publish a measure cut.",
+          "display": "32 Etudes by Rose, C., No. 20: the whole piece."
+        },
+        {
+          "id": "solo",
+          "type": "solo",
+          "title": "Solo",
+          "mode": "free_choice",
+          "notes": "Selected by the student and teacher. A copy must be brought for the judge.",
+          "display": "A solo of the student's choice."
+        }
+      ],
+      "selection_groups": [],
+      "submission": {
+        "formats": [
+          "live_in_person"
+        ],
+        "deadline": "2026-10-10",
+        "deadline_kind": "postmark",
+        "deadline_status": "announced",
+        "late_deadline": "2026-10-17",
+        "key_dates": [
+          {
+            "kind": "audition_day",
+            "date": "2026-12-04",
+            "location": "Christ Church United Methodist Church, Charleston, WV"
+          },
+          {
+            "kind": "audition_day",
+            "date": "2026-12-05",
+            "location": "Canady Creative Arts Center, Morgantown, WV"
+          },
+          {
+            "kind": "results_posted",
+            "date": "2026-12-08"
+          },
+          {
+            "kind": "event",
+            "date": "2027-03-06",
+            "label": "High School All-State Band performance",
+            "location": "Charleston Civic Center"
+          }
+        ],
+        "submitted_by": "director",
+        "fee": {
+          "amount": 20,
+          "currency": "USD",
+          "per": "instrument",
+          "late_amount": 30
+        },
+        "timezone": "America/New_York"
+      },
+      "provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-12-24T16:40:00Z",
+        "sources": [
+          {
+            "url": "https://wvallstateband.com/audition-music-for-2026-2027",
+            "kind": "web_page",
+            "title": "Audition Music for 2026-2027"
+          }
+        ],
+        "source_urls": [
+          "https://wvallstateband.com/audition-music-for-2026-2027"
+        ]
+      },
+      "ensemble_provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-12-24T16:40:00Z",
+        "sources": [
+          {
+            "url": "https://wvallstateband.com/high-school-information",
+            "kind": "web_page",
+            "title": "High School Information"
+          },
+          {
+            "url": "https://wvallstateband.com/audition-information",
+            "kind": "web_page",
+            "title": "Audition Information"
+          },
+          {
+            "url": "https://wvallstateband.com/files/1427987/2026%20Eligibility%20Doc",
+            "kind": "pdf",
+            "title": "2026 Eligibility Doc",
+            "sha256": "38984c6d743103c65eea923c071d113352cce8df9d0e89cc51358391e70dc57d",
+            "hash_basis": "bytes"
+          }
+        ],
+        "source_urls": [
+          "https://wvallstateband.com/high-school-information",
+          "https://wvallstateband.com/audition-information",
+          "https://wvallstateband.com/files/1427987/2026%20Eligibility%20Doc"
+        ]
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "schema_version": "0.1.0",
+      "id": "US/WV/2026-2027/concert-band/flute",
+      "fixture": false,
+      "country": "US",
+      "region": "WV",
+      "cycle": "2026-2027",
+      "ensemble_id": "concert-band",
+      "ensemble_type": "concert-band",
+      "level": "high_school",
+      "status": "published",
+      "requirements_status": "complete",
+      "revision": 1,
+      "changelog": [
+        {
+          "revision": 1,
+          "date": "2026-12-24",
+          "kind": "initial",
+          "summary": "Initial entry from the live audition music page."
+        }
+      ],
+      "ensemble_revision": 1,
+      "ensemble_changelog": [
+        {
+          "revision": 1,
+          "date": "2026-12-24",
+          "kind": "initial",
+          "summary": "Initial entry from the live high school band pages."
+        }
+      ],
+      "authority": {
+        "id": "wvbma",
+        "name": "West Virginia Bandmasters Association",
+        "url": "https://wvallstateband.com/"
+      },
+      "ensemble": {
+        "name": "West Virginia All-State Band"
+      },
+      "feeds": [],
+      "candidate": {
+        "label": "Flute",
+        "instruments": [
+          "flute"
+        ]
+      },
+      "pathway": {
+        "entry": "direct",
+        "stages": [
+          {
+            "id": "state-audition",
+            "level": "state",
+            "name": "High School All-State Band Audition",
+            "role": "audition",
+            "info_url": "https://wvallstateband.com/audition-information"
+          }
+        ]
+      },
+      "eligibility": {
+        "notes": "If the school offers band, enrollment in that ensemble is required. Applicants must be sponsored by their primary ensemble director, who must be a current WVMEA/NAfME member.",
+        "url": "https://wvallstateband.com/files/1427987/2026%20Eligibility%20Doc"
+      },
+      "requirements": [
+        {
+          "id": "major-scales",
+          "type": "scales",
+          "title": "Major scales",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "major",
+              "tonics": [
+                "G",
+                "D",
+                "A",
+                "E",
+                "F",
+                "Bb",
+                "Eb",
+                "Ab"
+              ],
+              "octaves": 2
+            },
+            {
+              "scale": "major",
+              "tonics": [
+                "C"
+              ],
+              "octaves": 3
+            }
+          ],
+          "articulation": "Slur up, tongue down",
+          "rhythm_pattern": "quarter-eighth pattern",
+          "notes": "The source asks for major scales through 4 sharps and 4 flats, two octaves, and C major in three octaves.",
+          "display": "Major scales on G, D, A, E, F, Bb, Eb and Ab, 2 octaves; and major scales on C, 3 octaves. Written pitch. Slur up, tongue down. Rhythm: quarter-eighth pattern."
+        },
+        {
+          "id": "chromatic-scale",
+          "type": "scales",
+          "title": "C chromatic scale",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "chromatic",
+              "tonics": [
+                "C"
+              ],
+              "octaves": 3
+            }
+          ],
+          "articulation": "Slur up, tongue down",
+          "rhythm_pattern": "quarter-eighth pattern",
+          "display": "Chromatic scales on C, 3 octaves. Written pitch. Slur up, tongue down. Rhythm: quarter-eighth pattern."
+        },
+        {
+          "id": "etude-1",
+          "type": "etude",
+          "title": "Etude 1",
+          "work": {
+            "title": "18 Small Etudes",
+            "composer": "Andersen, Joachim",
+            "catalog_number": "Op. 41"
+          },
+          "locator": {
+            "number": "5",
+            "movement": "Allegretto"
+          },
+          "cuts_status": "entire",
+          "notes": "The requirements page names this etude and provides a PDF. It does not publish a measure cut.",
+          "display": "18 Small Etudes by Andersen, Joachim, No. 5, Allegretto: the whole piece."
+        },
+        {
+          "id": "etude-2",
+          "type": "etude",
+          "title": "Etude 2",
+          "work": {
+            "title": "24 Etudes for the Flute",
+            "composer": "Andersen, Joachim",
+            "catalog_number": "Op. 33"
+          },
+          "locator": {
+            "number": "19",
+            "movement": "Adagio"
+          },
+          "cuts_status": "entire",
+          "notes": "The requirements page names this etude and provides a PDF. It does not publish a measure cut.",
+          "display": "24 Etudes for the Flute by Andersen, Joachim, No. 19, Adagio: the whole piece."
+        },
+        {
+          "id": "solo",
+          "type": "solo",
+          "title": "Solo",
+          "mode": "free_choice",
+          "notes": "Selected by the student and teacher. A copy must be brought for the judge.",
+          "display": "A solo of the student's choice."
+        }
+      ],
+      "selection_groups": [],
+      "submission": {
+        "formats": [
+          "live_in_person"
+        ],
+        "deadline": "2026-10-10",
+        "deadline_kind": "postmark",
+        "deadline_status": "announced",
+        "late_deadline": "2026-10-17",
+        "key_dates": [
+          {
+            "kind": "audition_day",
+            "date": "2026-12-04",
+            "location": "Christ Church United Methodist Church, Charleston, WV"
+          },
+          {
+            "kind": "audition_day",
+            "date": "2026-12-05",
+            "location": "Canady Creative Arts Center, Morgantown, WV"
+          },
+          {
+            "kind": "results_posted",
+            "date": "2026-12-08"
+          },
+          {
+            "kind": "event",
+            "date": "2027-03-06",
+            "label": "High School All-State Band performance",
+            "location": "Charleston Civic Center"
+          }
+        ],
+        "submitted_by": "director",
+        "fee": {
+          "amount": 20,
+          "currency": "USD",
+          "per": "instrument",
+          "late_amount": 30
+        },
+        "timezone": "America/New_York"
+      },
+      "provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-12-24T16:40:00Z",
+        "sources": [
+          {
+            "url": "https://wvallstateband.com/audition-music-for-2026-2027",
+            "kind": "web_page",
+            "title": "Audition Music for 2026-2027"
+          }
+        ],
+        "source_urls": [
+          "https://wvallstateband.com/audition-music-for-2026-2027"
+        ]
+      },
+      "ensemble_provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-12-24T16:40:00Z",
+        "sources": [
+          {
+            "url": "https://wvallstateband.com/high-school-information",
+            "kind": "web_page",
+            "title": "High School Information"
+          },
+          {
+            "url": "https://wvallstateband.com/audition-information",
+            "kind": "web_page",
+            "title": "Audition Information"
+          },
+          {
+            "url": "https://wvallstateband.com/files/1427987/2026%20Eligibility%20Doc",
+            "kind": "pdf",
+            "title": "2026 Eligibility Doc",
+            "sha256": "38984c6d743103c65eea923c071d113352cce8df9d0e89cc51358391e70dc57d",
+            "hash_basis": "bytes"
+          }
+        ],
+        "source_urls": [
+          "https://wvallstateband.com/high-school-information",
+          "https://wvallstateband.com/audition-information",
+          "https://wvallstateband.com/files/1427987/2026%20Eligibility%20Doc"
+        ]
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "schema_version": "0.1.0",
+      "id": "US/WV/2026-2027/concert-band/trumpet",
+      "fixture": false,
+      "country": "US",
+      "region": "WV",
+      "cycle": "2026-2027",
+      "ensemble_id": "concert-band",
+      "ensemble_type": "concert-band",
+      "level": "high_school",
+      "status": "published",
+      "requirements_status": "complete",
+      "revision": 1,
+      "changelog": [
+        {
+          "revision": 1,
+          "date": "2026-12-24",
+          "kind": "initial",
+          "summary": "Initial entry from the live audition music page."
+        }
+      ],
+      "ensemble_revision": 1,
+      "ensemble_changelog": [
+        {
+          "revision": 1,
+          "date": "2026-12-24",
+          "kind": "initial",
+          "summary": "Initial entry from the live high school band pages."
+        }
+      ],
+      "authority": {
+        "id": "wvbma",
+        "name": "West Virginia Bandmasters Association",
+        "url": "https://wvallstateband.com/"
+      },
+      "ensemble": {
+        "name": "West Virginia All-State Band"
+      },
+      "feeds": [],
+      "candidate": {
+        "label": "Trumpet",
+        "instruments": [
+          "trumpet-bb"
+        ]
+      },
+      "pathway": {
+        "entry": "direct",
+        "stages": [
+          {
+            "id": "state-audition",
+            "level": "state",
+            "name": "High School All-State Band Audition",
+            "role": "audition",
+            "info_url": "https://wvallstateband.com/audition-information"
+          }
+        ]
+      },
+      "eligibility": {
+        "notes": "If the school offers band, enrollment in that ensemble is required. Applicants must be sponsored by their primary ensemble director, who must be a current WVMEA/NAfME member.",
+        "url": "https://wvallstateband.com/files/1427987/2026%20Eligibility%20Doc"
+      },
+      "requirements": [
+        {
+          "id": "major-scales",
+          "type": "scales",
+          "title": "Major scales",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "major",
+              "tonics": [
+                "C",
+                "G",
+                "D",
+                "A",
+                "E",
+                "F",
+                "Bb",
+                "Eb",
+                "Ab"
+              ]
+            }
+          ],
+          "articulation": "Slur up, tongue down",
+          "rhythm_pattern": "quarter-eighth pattern",
+          "notes": "The source asks for major scales through 4 sharps and 4 flats and does not state octave counts.",
+          "display": "Major scales on C, G, D, A, E, F, Bb, Eb and Ab. Written pitch. Slur up, tongue down. Rhythm: quarter-eighth pattern."
+        },
+        {
+          "id": "chromatic-scale",
+          "type": "scales",
+          "title": "Chromatic scale",
+          "pitch_reference": "written",
+          "items": [
+            {
+              "scale": "chromatic"
+            }
+          ],
+          "articulation": "Slur up, tongue down",
+          "rhythm_pattern": "eighth notes",
+          "notes": "Low C to high C, back down to low F-sharp, and back up to low C. Octave numbers are not printed on the source page.",
+          "display": "Chromatic scale. Written pitch. Slur up, tongue down. Rhythm: eighth notes."
+        },
+        {
+          "id": "etude-1",
+          "type": "etude",
+          "title": "Etude 1",
+          "work": {
+            "title": "Twenty-Seven Melodious and Rhythmical Exercises",
+            "composer": "Small, J. L."
+          },
+          "locator": {
+            "number": "8"
+          },
+          "cuts_status": "published",
+          "cuts": [
+            {
+              "from": {
+                "measure": 1
+              },
+              "to": {
+                "measure": 40
+              }
+            }
+          ],
+          "tempo": {
+            "beat_unit": "dotted_quarter",
+            "bpm": 68,
+            "strictness": "unspecified"
+          },
+          "display": "Twenty-Seven Melodious and Rhythmical Exercises by Small, J. L., No. 8: from m. 1 to m. 40. Tempo dotted quarter = 68."
+        },
+        {
+          "id": "etude-2",
+          "type": "etude",
+          "title": "Etude 2",
+          "work": {
+            "title": "Etudes de Style",
+            "composer": "Arban, J. B."
+          },
+          "locator": {
+            "number": "2"
+          },
+          "cuts_status": "entire",
+          "tempo": {
+            "beat_unit": "quarter",
+            "bpm": 62,
+            "strictness": "unspecified"
+          },
+          "notes": "The requirements page names this etude and does not publish a measure cut.",
+          "display": "Etudes de Style by Arban, J. B., No. 2: the whole piece. Tempo quarter = 62."
+        },
+        {
+          "id": "solo",
+          "type": "solo",
+          "title": "Solo",
+          "mode": "free_choice",
+          "notes": "Selected by the student and teacher. A copy must be brought for the adjudicator.",
+          "display": "A solo of the student's choice."
+        }
+      ],
+      "selection_groups": [],
+      "submission": {
+        "formats": [
+          "live_in_person"
+        ],
+        "deadline": "2026-10-10",
+        "deadline_kind": "postmark",
+        "deadline_status": "announced",
+        "late_deadline": "2026-10-17",
+        "key_dates": [
+          {
+            "kind": "audition_day",
+            "date": "2026-12-04",
+            "location": "Christ Church United Methodist Church, Charleston, WV"
+          },
+          {
+            "kind": "audition_day",
+            "date": "2026-12-05",
+            "location": "Canady Creative Arts Center, Morgantown, WV"
+          },
+          {
+            "kind": "results_posted",
+            "date": "2026-12-08"
+          },
+          {
+            "kind": "event",
+            "date": "2027-03-06",
+            "label": "High School All-State Band performance",
+            "location": "Charleston Civic Center"
+          }
+        ],
+        "submitted_by": "director",
+        "fee": {
+          "amount": 20,
+          "currency": "USD",
+          "per": "instrument",
+          "late_amount": 30
+        },
+        "timezone": "America/New_York"
+      },
+      "provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-12-24T16:40:00Z",
+        "sources": [
+          {
+            "url": "https://wvallstateband.com/audition-music-for-2026-2027",
+            "kind": "web_page",
+            "title": "Audition Music for 2026-2027"
+          }
+        ],
+        "source_urls": [
+          "https://wvallstateband.com/audition-music-for-2026-2027"
+        ]
+      },
+      "ensemble_provenance": {
+        "verification_status": "unverified",
+        "retrieved_at": "2026-12-24T16:40:00Z",
+        "sources": [
+          {
+            "url": "https://wvallstateband.com/high-school-information",
+            "kind": "web_page",
+            "title": "High School Information"
+          },
+          {
+            "url": "https://wvallstateband.com/audition-information",
+            "kind": "web_page",
+            "title": "Audition Information"
+          },
+          {
+            "url": "https://wvallstateband.com/files/1427987/2026%20Eligibility%20Doc",
+            "kind": "pdf",
+            "title": "2026 Eligibility Doc",
+            "sha256": "38984c6d743103c65eea923c071d113352cce8df9d0e89cc51358391e70dc57d",
+            "hash_basis": "bytes"
+          }
+        ],
+        "source_urls": [
+          "https://wvallstateband.com/high-school-information",
+          "https://wvallstateband.com/audition-information",
+          "https://wvallstateband.com/files/1427987/2026%20Eligibility%20Doc"
+        ]
+      },
+      "verification_status": "unverified"
+    }
+  ]
+}

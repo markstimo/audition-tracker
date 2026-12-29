@@ -11,6 +11,9 @@ authorities:
   - id: wvvma
     name: West Virginia Vocal Music Association
     url: https://www.wvvma.com/
+  - id: wvbma
+    name: West Virginia Bandmasters Association
+    url: https://wvallstateband.com/
 allowed_source_prefixes:
   - https://www.wvmea.org/
   - https://wvmea.org/
