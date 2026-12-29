@@ -11,6 +11,8 @@
     "test": "node --test \"tests/**/*.test.mjs\"",
     "lint:schema": "node scripts/lint-schemas.mjs",
     "lint:forms": "node scripts/lint-forms.mjs",
+    "parse:issue": "node scripts/parse-issue.mjs",
+    "render:issue": "node scripts/render-issue.mjs",
     "build:schemas": "node scripts/build-schemas.mjs",
     "validate": "node scripts/validate.mjs",
     "build": "node scripts/build.mjs"

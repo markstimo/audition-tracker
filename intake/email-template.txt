@@ -1,0 +1,18 @@
+State: WV
+School year: 2026-2027
+Level: High school
+Ensemble: Concert Band
+Instrument or voice part: Clarinet
+What kind of update: New requirements posted
+How the official information is available: Public web page or PDF
+Official source link: https://
+Date or version shown on the document or email:
+What changed, in your own words:
+Details if you have them:
+Your role: Band director
+Confirmations:
+This information comes from an official source.
+I am not uploading copyrighted music.
+I understand a reviewer will check this before it is published.
+
+Do not attach PDFs or photos of music. A reply address may stay in the mailbox; it is not copied into the GitHub issue.
