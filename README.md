@@ -31,7 +31,11 @@ All URLs in the index are relative to the index itself, so the same files work u
   - `unverified`: entered, not confirmed against the source
   - `llm_extracted`: drafted from a source, not confirmed by a listed verifier
   - `human_verified`: confirmed by a listed verifier
-- `last_source_check` is the last successful source-watch time, or `null` until that workflow exists. Apps can use it to warn that data may be stale.
+- `last_source_check` is the last successful source-watch time, or `null` until that workflow has succeeded. Apps can use it to warn that data may be stale.
+
+## Source watch
+
+`.github/workflows/source-watch.yml` runs weekly. It re-fetches the public HTTPS sources already cited under `data/`, checks the region allowlist again after redirects, hashes each response in a temporary folder, and discards the download. Dead links, hash mismatches, stale retrievals, and upcoming-deadline warnings open or update one issue per region. The watch does not rewrite packets and does not publish the API. After a successful run, the next deploy can write that time to `last_source_check`.
 
 Hashes are SHA-256 over RFC 8785 canonical JSON.
 
@@ -50,6 +54,7 @@ npm run lint:schema
 npm run lint:forms
 npm run validate
 npm run build
+npm run watch:sources
 ```
 
 `npm run build` writes `dist/`. Production builds read `data/` only. `--include-fixtures` adds the synthetic region.

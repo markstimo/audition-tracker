@@ -39,6 +39,8 @@ A new source prefix or verifier must land in its own pull request before data ca
 
 A content change to a published candidate or ensemble file bumps that file's `revision` and adds a changelog entry. Packets are not deleted; a removed audition becomes `status: withdrawn`.
 
+The weekly source watch may open a region issue when a cited page is dead, a stored hash no longer matches, a retrieval is stale, or a deadline is near. That issue is a prompt to check the official source. It does not edit packets.
+
 ## Directors and educators
 
 You do not need to edit YAML. See [docs/for-directors.md](docs/for-directors.md).
