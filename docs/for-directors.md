@@ -24,7 +24,9 @@ If the association has not announced a date or list, say that. An honest gap is 
 
 If you have a GitHub account, open [Submit an audition update](https://github.com/markstimo/audition-tracker/issues/new?template=submit-audition-update.yml). The two long answers refuse file attachments.
 
-A no-account web form and project mailbox are planned. Until those are live, ask a colleague with a GitHub account to open the form, or watch this page for the later intake links.
+A no-account web form and project mailbox are planned. Those live links are not published until they exist. Until then, ask a colleague with a GitHub account to open the form, or watch this page for the later intake links.
+
+When the web form or mailbox is live, send the same facts as the GitHub form. Do not send a phone number, a personal email for publication, or file attachments. A reply address, if asked, stays off the public issue.
 
 ## What happens next
 

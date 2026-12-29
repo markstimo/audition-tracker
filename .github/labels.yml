@@ -1,0 +1,20 @@
+# Repository labels used by intake and triage. GitHub does not create these
+# from this file by itself; a maintainer creates any that are missing.
+- name: audition-update
+  color: "0E8A16"
+  description: A reported change to All-State audition requirements or dates
+- name: needs-triage
+  color: FBCA04
+  description: Waiting for a maintainer to review the report
+- name: extract
+  color: 1D76DB
+  description: Maintainer request to extract a draft packet from an official source
+- name: llm_extracted
+  color: 5319E7
+  description: Packet drafted by extraction and not yet human-verified
+- name: via-web-form
+  color: 006B75
+  description: Audition update submitted through the no-account web form
+- name: via-email
+  color: C5DEF5
+  description: Audition update submitted through the project mailbox

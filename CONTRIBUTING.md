@@ -42,3 +42,5 @@ A content change to a published candidate or ensemble file bumps that file's `re
 ## Directors and educators
 
 You do not need to edit YAML. See [docs/for-directors.md](docs/for-directors.md).
+
+No-account reports, once those channels exist, become GitHub issues through [docs/intake.md](docs/intake.md). The live form and mailbox links are not published until they exist.

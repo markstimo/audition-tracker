@@ -50,13 +50,15 @@ npm run lint:schema
 npm run lint:forms
 npm run validate
 npm run build
+node scripts/parse-issue.mjs
+node scripts/render-issue.mjs
 ```
 
 `npm run build` writes `dist/`. Production builds read `data/` only. `--include-fixtures` adds the synthetic region.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Directors can start with [docs/for-directors.md](docs/for-directors.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md). Directors can start with [docs/for-directors.md](docs/for-directors.md). No-account intake is described in [docs/intake.md](docs/intake.md); live form and mailbox links are not published until they exist.
 
 ## Licences
 
